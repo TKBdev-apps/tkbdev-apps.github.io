@@ -1,28 +1,28 @@
 /* ==========================================================================
    TKB Dev — Production Stylesheet
-   Palette aligned to 2K Hero Banner (obsidian #0B0E13, cyan #22D3EE, amber #F59E0B)
+   Palette aligned to 2K Hero Banner (charcoal #141210, amber #E0A44A)
    and Brand Kit (Anvil + Lightning emblem). Zero external font dependencies.
    ========================================================================== */
 
 :root {
-  --bg-base: #0b0e13;
-  --bg-elevated: #11161f;
-  --bg-card: #161d29;
-  --bg-card-hover: #1c2535;
-  --bg-glass: rgba(11, 14, 19, 0.82);
+  --bg-base: #141210;
+  --bg-elevated: #1d1a17;
+  --bg-card: #1d1a17;
+  --bg-card-hover: #25211d;
+  --bg-glass: rgba(20, 18, 16, 0.82);
 
   --border-subtle: rgba(148, 163, 184, 0.14);
   --border-strong: rgba(148, 163, 184, 0.28);
-  --border-cyan: rgba(34, 211, 238, 0.42);
+  --border-amber-soft: rgba(224, 164, 74, 0.42);
   --border-amber: rgba(245, 158, 11, 0.42);
 
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  --text-primary: #efe8de;
+  --text-secondary: #d9cfc3;
+  --text-muted: #b0a394;
 
-  --accent-cyan: #22d3ee;
-  --accent-cyan-soft: rgba(34, 211, 238, 0.12);
-  --accent-amber: #f59e0b;
+  --accent-amber-ui: #e0a44a;
+  --accent-amber-soft-ui: rgba(224, 164, 74, 0.12);
+  --accent-amber: #e0a44a;
   --accent-amber-soft: rgba(245, 158, 11, 0.12);
   --accent-ok: #34d399;
   --accent-ok-soft: rgba(52, 211, 153, 0.12);
@@ -35,7 +35,7 @@
   --radius-pill: 999px;
 
   --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.36);
-  --shadow-glow-cyan: 0 0 28px rgba(34, 211, 238, 0.18);
+  --shadow-glow-amber-ui: 0 0 28px rgba(224, 164, 74, 0.18);
   --shadow-glow-amber: 0 0 28px rgba(245, 158, 11, 0.18);
 
   --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
@@ -75,17 +75,17 @@ img {
 }
 
 a {
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
   text-decoration: none;
   transition: color var(--transition), border-color var(--transition), background-color var(--transition);
 }
 
 a:hover {
-  color: #67e8f9;
+  color: #e8c07a;
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent-cyan);
+  outline: 2px solid var(--accent-amber);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -94,8 +94,8 @@ a:hover {
   position: absolute;
   left: -9999px;
   top: 0;
-  background: var(--accent-cyan);
-  color: #0b0e13;
+  background: var(--accent-amber);
+  color: #141210;
   font-weight: 700;
   padding: 0.75rem 1.25rem;
   z-index: 9999;
@@ -190,7 +190,7 @@ a:hover {
 }
 
 .nav-links a[aria-current="page"] {
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
 }
 
 .nav-toggle {
@@ -227,25 +227,25 @@ a:hover {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #22d3ee 0%, #0ea5e9 100%);
+  background: linear-gradient(135deg, #e0a44a 0%, #c4842e 100%);
   color: #061018;
-  box-shadow: var(--shadow-glow-cyan);
+  box-shadow: var(--shadow-glow-amber);
 }
 
 .btn-primary:hover {
   color: #061018;
-  background: linear-gradient(135deg, #67e8f9 0%, #38bdf8 100%);
+  background: linear-gradient(135deg, #e8c07a 0%, #e0a44a 100%);
 }
 
 .btn-amber {
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  background: linear-gradient(135deg, #e0a44a 0%, #d97706 100%);
   color: #130c02;
   box-shadow: var(--shadow-glow-amber);
 }
 
 .btn-amber:hover {
   color: #130c02;
-  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  background: linear-gradient(135deg, #fbbf24 0%, #e0a44a 100%);
 }
 
 .btn-ghost {
@@ -256,7 +256,7 @@ a:hover {
 
 .btn-ghost:hover {
   color: var(--text-primary);
-  border-color: var(--accent-cyan);
+  border-color: var(--accent-amber);
   background: rgba(34, 211, 238, 0.1);
 }
 
@@ -323,9 +323,9 @@ a:hover {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
   background: rgba(11, 14, 19, 0.78);
-  border: 1px solid var(--border-cyan);
+  border: 1px solid var(--border-amber);
   padding: 0.35rem 0.9rem;
   border-radius: var(--radius-pill);
   margin-bottom: 1.25rem;
@@ -348,7 +348,7 @@ a:hover {
 }
 
 .gradient-text {
-  background: linear-gradient(95deg, #22d3ee 0%, #f1f5f9 52%, #f59e0b 100%);
+  background: linear-gradient(95deg, #e0a44a 0%, #efe8de 52%, #e0a44a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -464,14 +464,14 @@ a:hover {
 }
 
 .filter-btn:hover {
-  border-color: var(--border-cyan);
+  border-color: var(--border-amber);
   color: var(--text-primary);
 }
 
 .filter-btn.is-active {
-  background: var(--accent-cyan-soft);
-  border-color: var(--accent-cyan);
-  color: var(--accent-cyan);
+  background: var(--accent-amber-soft);
+  border-color: var(--accent-amber);
+  color: var(--accent-amber);
 }
 
 .search-box {
@@ -493,8 +493,8 @@ a:hover {
 
 .search-box input:focus {
   outline: none;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 0 3px var(--accent-cyan-soft);
+  border-color: var(--accent-amber);
+  box-shadow: 0 0 0 3px var(--accent-amber-soft);
 }
 
 .apps-grid {
@@ -517,7 +517,7 @@ a:hover {
 
 .app-card:hover {
   transform: translateY(-3px);
-  border-color: var(--border-cyan);
+  border-color: var(--border-amber);
   background: var(--bg-card-hover);
 }
 
@@ -542,7 +542,7 @@ a:hover {
   font-family: var(--font-mono);
   font-weight: 800;
   font-size: 0.9rem;
-  border: 1px solid var(--border-cyan);
+  border: 1px solid var(--border-amber);
   background: linear-gradient(135deg, rgba(34, 211, 238, 0.16), rgba(245, 158, 11, 0.14));
   color: var(--text-primary);
   flex-shrink: 0;
@@ -565,12 +565,6 @@ a:hover {
   border: 1px solid var(--border-subtle);
   color: var(--text-secondary);
   background: rgba(255, 255, 255, 0.04);
-}
-
-.badge-cyan {
-  color: var(--accent-cyan);
-  border-color: var(--border-cyan);
-  background: var(--accent-cyan-soft);
 }
 
 .badge-amber {
@@ -660,7 +654,7 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
   margin-bottom: 0.6rem;
 }
 
@@ -819,7 +813,7 @@ a:hover {
 }
 
 .doc-toc a:hover {
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
   background: rgba(255, 255, 255, 0.04);
 }
 
@@ -864,8 +858,8 @@ a:hover {
 }
 
 .callout {
-  border-left: 3px solid var(--accent-cyan);
-  background: var(--accent-cyan-soft);
+  border-left: 3px solid var(--accent-amber);
+  background: var(--accent-amber-soft);
   padding: 0.95rem 1.15rem;
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   margin: 1rem 0;
@@ -950,7 +944,7 @@ tr:last-child td {
 
 .accordion-trigger[aria-expanded="true"] .accordion-icon {
   transform: rotate(45deg);
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
 }
 
 .accordion-icon {
@@ -1013,8 +1007,8 @@ tr:last-child td {
 .form-field select:focus,
 .form-field textarea:focus {
   outline: none;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 0 3px var(--accent-cyan-soft);
+  border-color: var(--accent-amber);
+  box-shadow: 0 0 0 3px var(--accent-amber-soft);
 }
 
 .report-preview {
@@ -1047,7 +1041,7 @@ tr:last-child td {
 .release-entry {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--accent-cyan);
+  border-left: 3px solid var(--accent-amber);
   border-radius: var(--radius-md);
   padding: 1.4rem 1.5rem;
 }
@@ -1118,7 +1112,7 @@ tr:last-child td {
   max-height: 90vh;
   overflow-y: auto;
   background: var(--bg-elevated);
-  border: 1px solid var(--border-cyan);
+  border: 1px solid var(--border-amber);
   border-radius: var(--radius-lg);
   padding: 1.75rem;
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
@@ -1180,7 +1174,7 @@ tr:last-child td {
 }
 
 .footer-col a:hover {
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
 }
 
 .footer-bottom {
@@ -1222,7 +1216,7 @@ tr:last-child td {
     left: 0;
     right: 0;
     z-index: 120;
-    background: #0b0e13;
+    background: #141210;
     border-bottom: 1px solid var(--border-strong);
     flex-direction: column;
     align-items: stretch;

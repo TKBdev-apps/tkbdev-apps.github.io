@@ -7,7 +7,7 @@
     "pocket-pt": {
       name: "Pocket PT",
       platform: "Android (Kotlin / Jetpack Compose)",
-      version: "v2.5.4 (Staging) · v2.5.3 (Play Closed Alpha)",
+      version: "v2.5.8 (v31)",
       packageId: "com.pts.fitness",
       privacyAnchor: "/privacy/pocket-pt",
       summary:
@@ -120,6 +120,90 @@
         "Three workflow presets: Quick Local, Spec and Build, and Full Review.",
         "Optional LAN Pair PIN/QR code (default off) links Android companion devices over the private local network.",
         "No paid API keys required. Runs against local inference servers on your own hardware."
+      ]
+    },
+    "voice-studio": {
+      name: "Voice Studio",
+      platform: "Windows 10 / 11 (Local Voice & TTS)",
+      version: "Desktop Studio",
+      packageId: "TKB.VoiceStudio",
+      privacyAnchor: "/privacy#voice-studio",
+      summary:
+        "Local voice synthesis, offline dictation, and hotkey voice typing built for low-latency desktop workflows without cloud audio uploads.",
+      highlights: [
+        "Runs speech-to-text and TTS pipelines directly on local hardware.",
+        "Global hotkey voice typing for notes, prompts, and desktop apps.",
+        "Zero external audio transmission, zero cloud voice accounts, and no paid API keys."
+      ]
+    },
+    "velo": {
+      name: "Velo",
+      platform: "Windows 10 / 11 (.NET 8 WPF + WebView2)",
+      version: "DevHub v1",
+      packageId: "TKB.Velo",
+      privacyAnchor: "/privacy#velo",
+      summary:
+        "Desktop orchestration hub with dual-screen layout management, local SQLite FTS5/BM25 indexing, and token-saving local pipelines.",
+      highlights: [
+        "Dual-screen workspace orchestration and quick-launch routing across TKB tools.",
+        "Local SQLite FTS5/BM25 knowledge indexing with 3D graph visualization.",
+        "SmartRoute local verification with zero cloud lock-in."
+      ]
+    },
+    "win10-pump": {
+      name: "TKB Win10 Pump",
+      platform: "Windows 10 22H2 (PowerShell 5.1)",
+      version: "2026-12-22 Release",
+      packageId: "TKB.Win10Pump",
+      privacyAnchor: "/privacy#win10-pump",
+      summary:
+        "Standalone Windows 10 22H2 safe debloat and offline USB installer utility designed with restore-point safety and dry-run defaults.",
+      highlights: [
+        "Creates automatic Windows restore points and registry backups before any change.",
+        "Dry-run by default; keeps Microsoft Store, Defender, Photos, Calc, Snipping Tool, and WebView2 intact.",
+        "Supports offline USB installer matrices with zero network requirement."
+      ]
+    },
+    "ductline-vision": {
+      name: "Ductline Vision",
+      platform: "Windows 10 / 11 (Python / TypeScript CAD)",
+      version: "Parametric Suite",
+      packageId: "TKB.DuctlineVision",
+      privacyAnchor: "/privacy#ductline-vision",
+      summary:
+        "Parametric HVAC ductwork fitting generator following SMACNA and AS4254 standards with DXF roundtrip, clash detection, and BOM exports.",
+      highlights: [
+        "Parametric fitting generation with airflow and pressure-drop calculations.",
+        "Clean DXF roundtrip geometry and automated clash checks.",
+        "Exports fabrication BOMs and cut-lists to CSV and JSON locally."
+      ]
+    },
+    "yt-playlist-gen": {
+      name: "YT Research Playlist Generator",
+      platform: "Windows 10 / 11 (Python + Local Sidecar)",
+      version: "2026-12-20 Build",
+      packageId: "TKB.YTPlaylistGen",
+      privacyAnchor: "/privacy#yt-playlist-gen",
+      summary:
+        "Automated research playlist builder using YouTube Data API search, local scoring metrics, and local GPU transcription queues.",
+      highlights: [
+        "Builds deduplicated research video packs with local quality scoring.",
+        "Uses loopback OAuth (127.0.0.1) and a structured JSON job contract.",
+        "Zero third-party SaaS subscriptions or tracking intermediaries."
+      ]
+    },
+    "local-rs3d": {
+      name: "Local RS3D",
+      platform: "Windows 10 / 11 (.NET 8)",
+      version: "Local Engine Build",
+      packageId: "TKB.LocalRS3D",
+      privacyAnchor: "/privacy#local-rs3d",
+      summary:
+        "Offline-first 3D sandbox RPG built on .NET with local world persistence, deterministic tick simulation, and zero server lock-in.",
+      highlights: [
+        "All character saves, skills, and world data stay locally on disk.",
+        "Deterministic tick engine verified by automated unit test suites.",
+        "No live-service servers, ads, or microtransactions."
       ]
     }
   };
@@ -317,7 +401,7 @@
         const summary = supportForm.querySelector("#support-summary").value.trim() || "Support Request";
         const subject = encodeURIComponent("[TKB Dev Support] " + app + " — " + summary);
         const body = encodeURIComponent(text);
-        mailtoBtn.setAttribute("href", "mailto:support@tkbdev.com?subject=" + subject + "&body=" + body);
+        mailtoBtn.setAttribute("href", "mailto:admin@tkbdev.com?subject=" + subject + "&body=" + body);
       }
     }
 
