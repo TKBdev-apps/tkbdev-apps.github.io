@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HK12 Watch Companion Privacy Policy — TKB Dev</title>
+  <meta name="description" content="HK12 Watch Companion privacy policy: local BLE sync with HK12 Ultra watches, no vendor cloud account, and contact at support@tkbdev.com.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/privacy/hk12">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TKB Dev">
+  <meta property="og:title" content="TKB Dev">
+  <meta property="og:description" content="HK12 Watch Companion keeps watch data on the phone. Contact support@tkbdev.com.">
+  <meta property="og:url" content="https://tkbdev.com/privacy/hk12">
+  <meta property="og:image" content="https://tkbdev.com/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HK12 Watch Companion Privacy Policy — TKB Dev">
+  <meta name="twitter:description" content="Local-first privacy policy for HK12 Watch Companion.">
+  <meta name="twitter:image" content="https://tkbdev.com/og.jpg">
+
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="TKB Dev Home">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="TKB Dev emblem" width="36" height="36">
+        <span>TKB Dev</span>
+        <span class="brand-tag">Privacy</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav" data-nav-links>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#apps">Apps</a></li>
+          <li><a href="/changelog">Changelog</a></li>
+          <li><a href="/support">Support</a></li>
+          <li><a href="/privacy" aria-current="page">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-kicker">Companion app privacy policy</p>
+      <h1>HK12 Watch Companion Privacy Policy</h1>
+      <p class="section-desc" style="max-width:740px;">
+        HK12 Watch Companion is the TKB Dev Android companion for HK12 Ultra watches. Watch data syncs over a direct Bluetooth Low Energy link and stays on the phone. No vendor cloud account is required.
+      </p>
+      <div class="page-meta">
+        <span><strong>App:</strong> HK12 Watch Companion</span>
+        <span><strong>Package:</strong> com.tkb.hk12</span>
+        <span><strong>Publisher:</strong> TKB Dev</span>
+        <span><strong>Effective Date:</strong> December 22, 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:support@tkbdev.com">support@tkbdev.com</a></span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="HK12 privacy sections">
+        <h2>Sections</h2>
+        <ul>
+          <li><a href="#scope">1. Scope</a></li>
+          <li><a href="#ble">2. Direct BLE link</a></li>
+          <li><a href="#local-data">3. Data stored on the phone</a></li>
+          <li><a href="#permissions">4. Permissions</a></li>
+          <li><a href="#optional">5. Optional weather</a></li>
+          <li><a href="#no-collection">6. What TKB Dev does not collect</a></li>
+          <li><a href="#deletion">7. Retention and deletion</a></li>
+          <li><a href="#children">8. Children</a></li>
+          <li><a href="#contact">9. Contact</a></li>
+        </ul>
+      </aside>
+
+      <div class="doc-body">
+        <article class="doc-card" id="scope">
+          <h2>1. Scope</h2>
+          <p>
+            This page is the privacy policy for HK12 Watch Companion, also referred to as HK12 Watch Bridge in earlier TKB Dev materials. The publisher is <strong>TKB Dev</strong>. The studio-wide policy is at <a href="/privacy">https://tkbdev.com/privacy</a>.
+          </p>
+          <div class="callout">
+            <strong>Local-first commitment:</strong> The companion talks to the watch over Bluetooth. TKB Dev does not operate a watch cloud, and the app does not require a vendor account.
+          </div>
+        </article>
+
+        <article class="doc-card" id="ble">
+          <h2>2. Direct BLE link</h2>
+          <ul>
+            <li>HK12 Watch Companion communicates between the Android phone and a paired HK12 Ultra watch over Bluetooth Low Energy UART.</li>
+            <li>The watch exposes a separate Classic Bluetooth call-audio endpoint. Data sync uses the BLE endpoint inside the companion app.</li>
+            <li>No TKB Dev server sits between the phone and the watch.</li>
+          </ul>
+        </article>
+
+        <article class="doc-card" id="local-data">
+          <h2>3. Data stored on the phone</h2>
+          <p>The companion may store the following locally:</p>
+          <ul>
+            <li>Paired watch identity needed to reconnect over BLE.</li>
+            <li>Step counts, heart-rate readings, and watch status synced from the watch.</li>
+            <li>Notification text forwarded to the watch when Notification Access is granted.</li>
+            <li>Watchface layout previews and QuickJS micro-app packages prepared on the phone.</li>
+          </ul>
+          <p>These records stay in local phone storage. They are not uploaded to TKB Dev.</p>
+        </article>
+
+        <article class="doc-card" id="permissions">
+          <h2>4. Permissions</h2>
+          <ul>
+            <li><strong>Bluetooth</strong> (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>) is required to discover and communicate with the watch.</li>
+            <li><strong>Notification Access</strong> is optional. When granted, it forwards notification text over local BLE to the wrist. Notification content is not logged remotely.</li>
+          </ul>
+        </article>
+
+        <article class="doc-card" id="optional">
+          <h2>5. Optional weather</h2>
+          <p>
+            Weather sync is user-initiated. If enabled, the phone may fetch weather for display on the watch. That fetch does not send watch health readings or a TKB Dev account identifier, because the app has no TKB Dev account.
+          </p>
+        </article>
+
+        <article class="doc-card" id="no-collection">
+          <h2>6. What TKB Dev does not collect</h2>
+          <ul>
+            <li>TKB Dev does not collect watch telemetry, heart-rate history, or notification content.</li>
+            <li>The companion includes no advertising SDK and no vendor cloud upload path.</li>
+            <li>TKB Dev does not sell, rent, or broker HK12 Watch Companion data.</li>
+          </ul>
+        </article>
+
+        <article class="doc-card" id="deletion">
+          <h2>7. Retention and deletion</h2>
+          <p>
+            Local companion data remains until the user clears it. To erase app data, open <strong>Android Settings → Apps → HK12 Watch Companion → Storage and cache → Clear storage</strong>, or uninstall the app.
+          </p>
+          <p>
+            If you emailed TKB Dev about this app, write to <a href="mailto:support@tkbdev.com">support@tkbdev.com</a> to request deletion of that correspondence within 30 days.
+          </p>
+        </article>
+
+        <article class="doc-card" id="children">
+          <h2>8. Children</h2>
+          <p>
+            HK12 Watch Companion is not directed to children under 13, or the applicable age of digital consent. TKB Dev knowingly collects no personal data from children.
+          </p>
+        </article>
+
+        <article class="doc-card" id="contact">
+          <h2>9. Contact</h2>
+          <p>
+            Publisher: <strong>TKB Dev</strong><br>
+            Website: <a href="https://tkbdev.com">https://tkbdev.com</a><br>
+            Support and privacy: <a href="mailto:support@tkbdev.com">support@tkbdev.com</a><br>
+            Admin: <a href="mailto:admin@tkbdev.com">admin@tkbdev.com</a>
+          </p>
+          <p>
+            Related pages: <a href="/privacy">studio privacy policy</a>, <a href="/support">support</a>, <a href="/terms">terms</a>.
+          </p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TKB Dev. All rights reserved.</span>
+        <span>
+          <a href="/">Home</a> ·
+          <a href="/privacy">Privacy</a> ·
+          <a href="/support">Support</a> ·
+          <a href="mailto:support@tkbdev.com">support@tkbdev.com</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

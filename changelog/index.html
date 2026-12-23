@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changelog — TKB Dev</title>
+  <meta name="description" content="Release history for TKB Dev applications: Pocket PT, Apex Deck, HK12 Watch Companion, LU-TKB Hub, Super Notepad, Book Studio, File Sort, and Wallpaper Matrix.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/changelog">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TKB Dev">
+  <meta property="og:title" content="TKB Dev">
+  <meta property="og:description" content="Release notes across the TKB Dev Android and Windows application suite.">
+  <meta property="og:url" content="https://tkbdev.com/changelog">
+  <meta property="og:image" content="https://tkbdev.com/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Changelog — TKB Dev">
+  <meta name="twitter:description" content="Release notes for Pocket PT, Apex Deck, HK12 Watch Companion, LU-TKB Hub, and Windows tools.">
+  <meta name="twitter:image" content="https://tkbdev.com/og.jpg">
+
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="TKB Dev Home">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="TKB Dev emblem" width="36" height="36">
+        <span>TKB Dev</span>
+        <span class="brand-tag">Releases</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav" data-nav-links>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#apps">Apps</a></li>
+          <li><a href="/changelog" aria-current="page">Changelog</a></li>
+          <li><a href="/support">Support</a></li>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-kicker">Suite release log</p>
+      <h1>TKB Dev Changelog</h1>
+      <p class="section-desc" style="max-width:740px;">
+        Build milestones, architectural upgrades, and Play Store release preparation across the Android and Windows suite.
+      </p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="filter-toolbar" role="region" aria-label="Filter changelog entries">
+        <div class="filter-pills" role="group" aria-label="App release filter">
+          <button class="filter-btn is-active" type="button" data-release-filter="all" aria-pressed="true">All Releases</button>
+          <button class="filter-btn" type="button" data-release-filter="android" aria-pressed="false">Android</button>
+          <button class="filter-btn" type="button" data-release-filter="windows" aria-pressed="false">Windows</button>
+          <button class="filter-btn" type="button" data-release-filter="pocket-pt" aria-pressed="false">Pocket PT</button>
+          <button class="filter-btn" type="button" data-release-filter="apex-deck" aria-pressed="false">Apex Deck</button>
+          <button class="filter-btn" type="button" data-release-filter="hk12-watch-bridge" aria-pressed="false">HK12 Companion</button>
+          <button class="filter-btn" type="button" data-release-filter="lu-tkb-hub" aria-pressed="false">LU-TKB Hub</button>
+        </div>
+      </div>
+
+      <div class="release-list">
+        <article class="release-entry" data-release-entry data-app="tkb-web" data-platform="windows">
+          <div class="release-head">
+            <h2 class="release-title">TKB Dev Website <span class="badge badge-ok">v1.0.0</span> <span class="badge">Public site</span></h2>
+            <span class="release-date">2026-12-22</span>
+          </div>
+          <ul>
+            <li>Published the TKB Dev studio site with clean routes for privacy, support, terms, and changelog.</li>
+            <li>Added Play Console privacy pages at <a href="/privacy/pocket-pt">/privacy/pocket-pt</a> and <a href="/privacy/hk12">/privacy/hk12</a>.</li>
+            <li>Compressed hero and brand images to WebP with JPEG fallbacks, and kept the dark studio interface from the original drop.</li>
+          </ul>
+        </article>
+
+        <article class="release-entry" data-release-entry data-app="lu-tkb-hub" data-platform="windows">
+          <div class="release-head">
+            <h2 class="release-title">LU-TKB Hub <span class="badge badge-amber">Windows and Android</span> <span class="badge badge-ok">2026-12-22 Build</span></h2>
+            <span class="release-date">2026-12-22</span>
+          </div>
+          <ul>
+            <li>Delivered 1-click Connect with GPU VRAM handoff and a simplified 2-pane dark workspace.</li>
+            <li>Added three presets (Quick Local, Spec and Build, Full Review) with a default-off Advanced toggle.</li>
+            <li>Verified 107/107 frontend tests and 21/21 Rust backend library tests with zero typecheck errors.</li>
+          </ul>
+        </article>
+
+        <article class="release-entry" data-release-entry data-app="pocket-pt" data-platform="android">
+          <div class="release-head">
+            <h2 class="release-title">Pocket PT <span class="badge badge-cyan">Android</span> <span class="badge badge-ok">v2.5.4 Staging</span></h2>
+            <span class="release-date">2026-12-21</span>
+          </div>
+          <ul>
+            <li>Completed straight-set progression with RIR (2–3) and rest-cap verification plus a 1-session post-bump landing buffer.</li>
+            <li>Implemented 5-way live meal portion scaling (S 0.85× through XL 1.45×) with macro totals across all 28 meals.</li>
+            <li>Optimized 664 WebP exercise and stretch assets, passing 223/223 unit tests under Play Store size caps.</li>
+            <li>Standardized the 2-month free trial with read-only plus PDF export fallback and unlock passes via Google Play Billing.</li>
+          </ul>
+        </article>
+
+        <article class="release-entry" data-release-entry data-app="hk12-watch-bridge" data-platform="android">
+          <div class="release-head">
+            <h2 class="release-title">HK12 Watch Companion <span class="badge badge-cyan">Android</span> <span class="badge">Commercial UI</span></h2>
+            <span class="release-date">2026-12-21</span>
+          </div>
+          <ul>
+            <li>Shipped a refreshed 5-tab interface with locked SifliWriteGuard safety controls and no cloud dependencies.</li>
+            <li>Verified 410×494 watch display framing, CRC32-MPEG2/MD5 validation, and offline QuickJS micro-app packaging dry-run.</li>
+            <li>Passed 61/61 core module tests and 14/14 app debug/release test suites.</li>
+          </ul>
+        </article>
+
+        <article class="release-entry" data-release-entry data-app="apex-deck" data-platform="android">
+          <div class="release-head">
+            <h2 class="release-title">Apex Deck <span class="badge badge-cyan">Android</span> <span class="badge">Phase 2 · 10-Core</span></h2>
+            <span class="release-date">2026-12-20</span>
+          </div>
+          <ul>
+            <li>Bundled 10 verified ARM64 libretro cores (PSP, PS2, N64, NES, GBA, PS1, SNES, NDS, Dreamcast) with NOTICE_CORES.txt attribution.</li>
+            <li>Wired 120Hz display frame pacing with ADPF, 120Hz BFI, GLES 3.2 shaders, positional controller mapping, and analog trigger support.</li>
+            <li>Passed 69/69 automated tests and integrated Wave 1 system banners and genre covers.</li>
+          </ul>
+        </article>
+
+        <article class="release-entry" data-release-entry data-app="desktop-suite" data-platform="windows">
+          <div class="release-head">
+            <h2 class="release-title">Super Notepad, Book Studio, File Sort, and Wallpaper Matrix <span class="badge badge-amber">Windows</span></h2>
+            <span class="release-date">2026-12-20</span>
+          </div>
+          <ul>
+            <li>Unified dark-studio iconography and splash assets across the Windows desktop suite.</li>
+            <li>Super Notepad passed 57/57 core unit tests ahead of release audit.</li>
+            <li>File Sort added exclusion guards for hidden files (<code>desktop.ini</code>), active repositories, APK output folders, and CAD/Revit groupings.</li>
+          </ul>
+        </article>
+
+        <article class="release-entry" data-release-entry data-app="pocket-pt" data-platform="android">
+          <div class="release-head">
+            <h2 class="release-title">Pocket PT <span class="badge badge-cyan">Android</span> <span class="badge">v2.5.3 · Play Closed Alpha</span></h2>
+            <span class="release-date">2026-11-26</span>
+          </div>
+          <ul>
+            <li>Published Closed Alpha AAB (versionCode 28) on Google Play with local-first storage, PDF routine and meal exports, and bulk shake calorie accounting.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TKB Dev. All rights reserved.</span>
+        <span>
+          <a href="/">Home</a> ·
+          <a href="/privacy">Privacy</a> ·
+          <a href="/terms">Terms</a> ·
+          <a href="/support">Support</a> ·
+          <a href="mailto:support@tkbdev.com">support@tkbdev.com</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
