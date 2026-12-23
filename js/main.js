@@ -401,7 +401,7 @@
         const summary = supportForm.querySelector("#support-summary").value.trim() || "Support Request";
         const subject = encodeURIComponent("[TKB Dev Support] " + app + " — " + summary);
         const body = encodeURIComponent(text);
-        mailtoBtn.setAttribute("href", "mailto:admin@tkbdev.com?subject=" + subject + "&body=" + body);
+        mailtoBtn.setAttribute("href", "mailto:support@tkbdev.com?subject=" + subject + "&body=" + body);
       }
     }
 
