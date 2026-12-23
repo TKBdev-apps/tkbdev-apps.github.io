@@ -1,217 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Module 3: Gemini, NotebookLM &amp; Antigravity — TKB Dev Free AI &amp; Coding Course</title>
-  <meta name="description" content="Master Gemini 4 models, Gems vs. Notebooks (NotebookLM), reusable Gemini Skills, Task/Agent mode, and Google Antigravity&#x27;s 3-in-1 workspace.">
-  <meta name="theme-color" content="#0B0E13">
-  <link rel="canonical" href="https://tkbdev.com/course/module-3.html">
-  <link rel="stylesheet" href="course.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 3: Gemini, NotebookLM &amp; Antigravity | TKB Dev</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
-        <span class="brand-monogram" aria-hidden="true">TKB</span>
-        <span>TKB Dev</span>
-        <span class="brand-tag">Free Course</span>
-      </a>
-      <nav aria-label="Course navigation">
-        <ul class="nav-links">
-          <li><a href="index.html">Course Home</a></li>
-          <li><a href="module-1.html" aria-current="page">Modules</a></li>
-          <li><a href="glossary.html">Glossary</a></li>
-          <li><a href="cheatsheet.html">Cheat Sheet</a></li>
-          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
-        </ul>
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>TKB Dev Course</a>
+      <nav class="nav-links" aria-label="Course navigation">
+        <a href="https://tkbdev.com" target="_blank" rel="noopener">tkbdev.com &#8599;</a>
+        <a href="index.html#modules" class="active">Modules</a>
+        <a href="playlists.html">Research Playlists</a>
+        <a href="cheatsheet.html">Cheat Sheet</a>
+        <a href="glossary.html">Glossary</a>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
+  <main class="container">
     <section class="hero">
-      <div class="container">
-        <p class="kicker">Module 3 of 6 · 45 min · 21 Curated Sources</p>
-        <h1>Module 3 — Gemini, NotebookLM and Google Antigravity</h1>
-        <p class="hero-lead">Use Gemini for everyday tasks, Gems vs Notebooks, NotebookLM for studying your own sources, Gemini Skills, and Google Antigravity as an AI coding workspace.</p>
-        <div class="callout">
-          <strong>Module Lab Goal:</strong> Make a NotebookLM notebook from 2–3 sources and ask it questions, then open Antigravity and have it explain a small file to you step by step.
-        </div>
+      <div class="pill-row">
+        <span class="pill">Module 3 of 6</span>
+        <span class="pill">45 min</span>
+        <span class="pill">22 Curated Sources</span>
+        
       </div>
+      <h1>Module 3 &mdash; Gemini, NotebookLM and Google Antigravity</h1>
+      <p class="lead">Module 3 is split into exactly three digestible lessons so you can master Google&#x27;s core AI stack without information overload: everyday Gemini (Gems, Skills, and Tasks), NotebookLM for grounded study, and Google Antigravity for multi-agent work.</p>
     </section>
 
-    <section class="section">
-      <div class="container course-layout">
-        <aside class="toc-sidebar" aria-label="Module contents">
-          <h2>In This Module</h2>
-          <ul class="toc-list">
-          <li><a href="#lesson-3-1">Lesson 3.1: Gemini Models, Gems vs. Notebooks (NotebookLM) &amp; Skills</a></li>
-          <li><a href="#lesson-3-2">Lesson 3.2: Google Antigravity: 3-in-1 Editor, Agent Manager &amp; Browser</a></li>
-          <li><a href="#module-quiz">Self-Check Quiz</a></li>
-          <li><a href="#module-sources">Source Videos</a></li>
-          </ul>
-        </aside>
-
-        <div class="lesson-stack">
-      <article class="lesson-card" id="lesson-3-1">
-        <div class="lesson-header">
-          <span class="lesson-num">Lesson 3.1</span>
-          <h2>Gemini Models, Gems vs. Notebooks (NotebookLM) &amp; Skills</h2>
-          <p class="lesson-goal">By the end you can pick between a Gemini Notebook, a Gem, and a Gemini Skill—and build a grounded Notebook from 2–3 sources.</p>
-        </div>
-
-        <p>Google's Gemini ecosystem gives beginners three distinct tools that work better together than apart: <strong>Notebooks (NotebookLM)</strong> ground answers strictly in your uploaded sources (PDFs, Drive docs, YouTube links); <strong>Gems</strong> are reusable custom assistants with saved personas you can share; and <strong>Gemini Skills</strong> act like reusable 'recipe cards' that lock in your exact steps and output format so you stop re-pasting long prompts.</p>
-        <p>Across the Gemini 4 lineup, creators compare the faster everyday Gemini model with the high-volume option and the top-quality model—often matching heavy coding and multimodal tasks at higher speed. Meanwhile, Gemini Task/Agent mode can natively watch a video (sound + visuals) and turn it into a step-by-step SOP document.</p>
-
-        <h3>Key Words (Plain English)</h3>
-        <div class="terms-grid">
-          <div class="term-chip"><strong>NotebookLM / Gemini Notebook</strong>A source-grounded workspace that answers questions using only the files and links you attach.</div>
-          <div class="term-chip"><strong>Gem</strong>A reusable custom Gemini assistant saved with standing instructions and tone.</div>
-          <div class="term-chip"><strong>Gemini Skill</strong>A modular &#x27;recipe card&#x27; for a repeatable workflow that you can chain inside Gemini chat.</div>
-          <div class="term-chip"><strong>Grounding</strong>Forcing an AI to base answers on real attached files instead of guessing from memory.</div>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Feature</th><th>Best Used For</th><th>Beginner Example</th></tr></thead>
-            <tbody>
-              <tr><td>NotebookLM / Notebook</td><td>Studying or questioning specific documents</td><td>Upload 3 class PDFs and generate a study guide + audio overview</td></tr>
-              <tr><td>Gem</td><td>A reusable role you chat with often</td><td>A &#x27;Plain-English Editor&#x27; Gem that simplifies jargon</td></tr>
-              <tr><td>Gemini Skill</td><td>A repeatable step-by-step output recipe</td><td>A &#x27;Write Like Me&#x27; email reply or weekly summary skill</td></tr>
-              <tr><td>Task / Agent Mode</td><td>Multi-step work across files or videos</td><td>Watch a tutorial video and output a numbered checklist</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <h3>Hands-On Mini-Project</h3>
-        <ol>
-          <li>Open NotebookLM (or Gemini Notebooks) with a free Google account and click <strong>New Notebook</strong>.</li>
-          <li>Add 2–3 sources you want to understand (for example, a manual PDF, a Google Doc, or a public article link).</li>
-          <li>Ask the grounded prompt below and verify that the answer cites your attached sources.</li>
-          <li>Expected result: you get a plain-English summary with clickable citations pointing back to exact passages in your sources.</li>
-        </ol>
-        <h3>Copyable NotebookLM Study Prompt</h3>
-        <pre><code>Using ONLY the sources in this notebook:
-1. Explain the main idea in 4 simple sentences for a complete beginner.
-2. List 5 key terms and define each in one sentence.
-3. Give me 3 hands-on practice tasks I can try today.</code></pre>
-        <div class="callout callout-warn">
-          <strong>Common Beginner Mistakes to Avoid:</strong>
-          <ul>
-          <li>Uploading 50 unrelated files into one Notebook instead of 3–10 focused sources for one topic.</li>
-          <li>Re-typing the same formatting rules every day instead of saving them as a Gem or Gemini Skill.</li>
-          </ul>
-        </div>
-
-        <div class="callout callout-ok">
-          <strong>Zero-API Note:</strong> Uses free Google Account access to Gemini and NotebookLM. Zero paid API keys.
-        </div>
-      </article>
-      <article class="lesson-card" id="lesson-3-2">
-        <div class="lesson-header">
-          <span class="lesson-num">Lesson 3.2</span>
-          <h2>Google Antigravity: 3-in-1 Editor, Agent Manager &amp; Browser</h2>
-          <p class="lesson-goal">By the end you can open a small file in Google Antigravity and have it explain the file step by step before making any edits.</p>
-        </div>
-
-        <p><strong>Google Antigravity</strong> combines three tools into one workspace: a code editor, a multi-agent orchestrator, and a built-in browser that lets you watch agents test web pages live. Its redesigned interface keeps agent status and 'blocked on you' approvals right on the surface so you stay in control.</p>
-        <p>When a job has multiple independent parts, Antigravity's <code>/swarm</code> feature can split research and build tasks across parallel worker agents, and agents can automatically inspect and fix their own failed scripts on retry. You can also attach Google Drive Docs and emails directly for knowledge work—not just code.</p>
-
-        <h3>Key Words (Plain English)</h3>
-        <div class="terms-grid">
-          <div class="term-chip"><strong>Google Antigravity</strong>Google&#x27;s 3-in-1 AI workspace combining a code editor, multi-agent manager, and live test browser.</div>
-          <div class="term-chip"><strong>Orchestrator</strong>A control panel that starts, tracks, and coordinates multiple AI agents working at once.</div>
-          <div class="term-chip"><strong>/swarm</strong>An Antigravity command that splits a multi-part job across parallel worker agents.</div>
-        </div>
-
-        <h3>Hands-On Mini-Project</h3>
-        <ol>
-          <li>Open Google Antigravity and point it at your <code>hello-grok-build</code> practice folder (or any small HTML/Python file).</li>
-          <li>Run the read-only explanation prompt below first—do not ask for edits yet.</li>
-          <li>Once you understand every line, ask for one small improvement and watch the built-in browser preview update.</li>
-          <li>Expected result: Antigravity explains each line in plain English and shows the live result without guesswork.</li>
-        </ol>
-        <h3>Copyable Antigravity Read-First Prompt</h3>
-        <pre><code>Read index.html in this workspace.
-Do not edit any files yet.
-Explain what each section of the file does in plain English for a beginner, then suggest 2 small improvements I can choose from.</code></pre>
-        <div class="callout callout-warn">
-          <strong>Common Beginner Mistakes to Avoid:</strong>
-          <ul>
-          <li>Launching a parallel /swarm on a tiny 5-line edit where a single direct prompt is faster and cleaner.</li>
-          <li>Skipping the follow-up review prompt—asking Gemini for its &#x27;top 3 fixes&#x27; catches edge cases quickly.</li>
-          </ul>
-        </div>
-
-        <div class="callout callout-ok">
-          <strong>Zero-API Note:</strong> Uses Google Antigravity&#x27;s free tier features and your standard Google account.
-        </div>
-      </article>
-
-          <section id="module-quiz">
-        <div class="quiz-box">
-          <h3>Quick Self-Check Quiz</h3>
-          <ol>
-          <li>When should you choose a NotebookLM Notebook instead of a regular chat?</li>
-          <li>What are the three tools combined inside Google Antigravity?</li>
-          <li>What is a Gemini Skill?</li>
-          </ol>
-          <details>
-            <summary>Show Answers</summary>
-            <ol>
-          <li><strong>Q1:</strong> When you want answers grounded strictly in specific documents or links you attach, with citations.</li>
-          <li><strong>Q2:</strong> A code editor, a multi-agent orchestrator/manager, and a built-in browser for live testing.</li>
-          <li><strong>Q3:</strong> A reusable recipe card that saves your exact workflow instructions and formatting so you don&#x27;t re-paste prompts.</li>
-            </ol>
-          </details>
-        </div>
-          </section>
-
-          <section class="lesson-card" id="module-sources">
-            <h3>Sources Behind Module 3</h3>
-            <p>Synthesized exclusively from TKB Dev's curated 2026 research playlists (uploaded in 2026, 5,000+ views).</p>
-        <details>
-          <summary>Module Source Videos (21 curated 2026 references)</summary>
-          <ol class="source-list">
-          <li><a href="https://www.youtube.com/watch?v=7I8B7CQky0Y" target="_blank" rel="noopener noreferrer">Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)</a> — Peter Yang (124,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=j8wdu5VTozs" target="_blank" rel="noopener noreferrer">How to Use Google Antigravity Better than 99% of People! (8 hacks)</a> — Duncan Rogoff \| Learn Claude Code (115,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=iDUhGEwyFIo" target="_blank" rel="noopener noreferrer">Google Antigravity Is a Whole New App Now 🤯 (Full Tutorial)</a> — Your AI Workflow (33,400)</li>
-          <li><a href="https://www.youtube.com/watch?v=oXmofS-sjwI" target="_blank" rel="noopener noreferrer">This Gemini/NotebookLM System Will Make You SO Smart It Feels Illegal</a> — Sandeep Swadia (1,800,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=-_FizlRlfYs" target="_blank" rel="noopener noreferrer">How To Master Google Gemini in 2026 (Free Course)</a> — Paul J Lipsky (548,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=4U6uNznuO98" target="_blank" rel="noopener noreferrer">The NEW Google Gemini is Insane (Master it in 15 Minutes)</a> — Jeff Su (1,980,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=dkNYOlIK7ZI" target="_blank" rel="noopener noreferrer">Give Me 12 Minutes, I’ll Make You a Gemini Notebook Pro</a> — Paul J Lipsky (548,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=aw_k00T4UFk" target="_blank" rel="noopener noreferrer">Antigravity + Claude Code IS INCREDIBLE! NEW AI Coding Workflow Can Build and Automate EVERYTHING!</a> — WorldofAI (263,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=Gb2338YH_d8" target="_blank" rel="noopener noreferrer">Gemini Skills: Full Tutorial for Beginners + Free Skills</a> — AI2Play (38,800)</li>
-          <li><a href="https://www.youtube.com/watch?v=n9j_Tbj7NHQ" target="_blank" rel="noopener noreferrer">How to use Gemini at Work with Google Workspace, NotebookLM, and Gemini Enterprise | Lesson 1</a> — Google Workspace (1,110,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=Zm9El6rng-o" target="_blank" rel="noopener noreferrer">How to Use Google Gemini Better Than 99% of People</a> — Futurepedia (779,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=uSVBfyHBiDU" target="_blank" rel="noopener noreferrer">How to Use Google NotebookLM (Full Tutorial)</a> — Kevin Stratvert (4,530,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=QjbubjsKqYc" target="_blank" rel="noopener noreferrer">Google’s New Antigravity For Knowledge Work</a> — Paul J Lipsky (548,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=wr_RP850CIY" target="_blank" rel="noopener noreferrer">What Googlers built with Gemini 4 Neon</a> — Google for Developers (2,690,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=Sb5IzEUFqso" target="_blank" rel="noopener noreferrer">Google Antigravity Just Dropped 10 MASSIVE Features (Master in 9 mins)</a> — Evan Burger (12,700)</li>
-          <li><a href="https://www.youtube.com/watch?v=jYWQtG8BBSY" target="_blank" rel="noopener noreferrer">Google Antigravity, Redesigned</a> — Google Antigravity (197,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=AbfheTIO2Ec" target="_blank" rel="noopener noreferrer">Gemini Neon Is Here (Personally Tested)</a> — Paul J Lipsky (548,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=OiP0YBHLjqo" target="_blank" rel="noopener noreferrer">Gemini Skills Are Finally Here (Master in 9 Minutes)</a> — Futurepedia (779,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=loyrznocM20" target="_blank" rel="noopener noreferrer">Gems vs. Notebooks in Gemini (When To Use Each)</a> — Paul J Lipsky (548,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=Dr222Xcx1xM" target="_blank" rel="noopener noreferrer">Gemini Agent Is Your NEW Way to Work (Gemini Tasks)</a> — Grace Leung (156,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=HANILv4mTzk" target="_blank" rel="noopener noreferrer">Google Antigravity: 7 Ways to Run AI Agents (and When NOT to)</a> — AI with Surya (35,500)</li>
-          </ol>
-        </details>
-          </section>
-
-          <nav class="pager" aria-label="Module pagination">
-            <a class="btn btn-ghost" href="module-2.html">&larr; Module 2</a>
-            <a class="btn btn-ghost" href="glossary.html">Glossary</a>
-            <a class="btn btn-primary" href="module-4.html">Next: Module 4 &rarr;</a>
-          </nav>
-        </div>
+    <article class="lesson">
+      <div class="lesson-header">
+        <h3>Lesson 3.1 — Everyday Gemini: Models, Gems, Skills &amp; Tasks</h3>
+        <p class="lesson-goal">By the end, you can pick the right Gemini model for a job and turn a repeatable prompt into a reusable Gemini Skill or Gem.</p>
       </div>
-    </section>
+        <p>Google Gemini gives beginners a huge amount of power on a free Google account, and even more headroom on the $7/month Google AI Plus plan or Google AI Pro. Knowing which model to pick saves time: Hydrogen (and newer Helium) is fast for high-volume everyday tasks, Neon is the fast reasoning model for coding and deeper work, and Carbon targets top-end quality.</p>
+        <p>Instead of re-pasting the same long instructions every day, use Gems (reusable custom assistants you can share) and Gemini Skills (reusable recipe cards that lock in your exact steps and format — even on a free account).</p>
+        <p>Gemini also includes Task mode (Gemini Agent) inside the web app, which can handle multi-step work like watching a video natively and turning it into a step-by-step guide.</p>
+
+      <h4>Key Words</h4>
+      <ul class="kw-list">
+          <li><strong>Gem:</strong> A custom Gemini assistant with saved instructions that you can reuse or share.</li>
+          <li><strong>Gemini Skill:</strong> A reusable &#x27;recipe card&#x27; that locks in your exact workflow steps, tone, and output format.</li>
+          <li><strong>Gemini 4 Neon:</strong> Google&#x27;s fast reasoning model built for coding, planning, and structured problem-solving.</li>
+          <li><strong>Canvas:</strong> A side-by-side workspace inside Gemini for editing documents, outlines, or live previews.</li>
+      </ul>
+
+      <h4>Hands-On Lab</h4>
+      <ol class="lab-steps">
+          <li>Sign into Gemini in your browser with a free Google account (or Google AI Plus).</li>
+          <li>Start a chat and refine a prompt until you love the result — for example, turning rough meeting notes into a 5-bullet action list.</li>
+          <li>Now ask Gemini: <code>Turn the exact rules from this chat into a short reusable Gemini Skill recipe card I can save and reuse.</code></li>
+          <li>Save that recipe as a Gem or Skill and test it on a fresh paragraph of notes.</li>
+      </ol>
+      <div class="callout">
+        <strong>What you should see if it worked:</strong> You should get a clean, repeatable Skill or Gem that formats new notes identically every time without re-explaining your rules.
+      </div>
+
+      <h4>Cheat Sheet</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keep This Handy</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Pick the model</strong></td><td>Hydrogen/Helium = fast everyday; Neon = reasoning &amp; coding; Carbon = top quality.</td></tr>
+            <tr><td><strong>Gems vs Notebooks</strong></td><td>Use Gems for repeatable personas/tasks; use Notebooks to ground answers in specific files.</td></tr>
+            <tr><td><strong>Power prompt tip</strong></td><td>Ask Gemini: &#x27;Help me turn this into a power prompt.&#x27;</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Quick Quiz</h4>
+      <ol class="lab-steps">
+          <li>What is the difference between a Gemini Gem and a Gemini Notebook?</li>
+          <li>Can you use Gemini Skills on a free Google account?</li>
+          <li>Which Gemini 4 model sits between fast Hydrogen and top-end Carbon for reasoning and coding?</li>
+      </ol>
+      <details>
+        <summary>Answers</summary>
+        <ol class="lab-steps">
+          <li><strong>Q1:</strong> A Gem is a reusable custom assistant for a task, while a Notebook organizes chats grounded in your specific uploaded sources.</li>
+          <li><strong>Q2:</strong> Yes. Custom Gemini Skills work even on a free account.</li>
+          <li><strong>Q3:</strong> Gemini 4 Neon.</li>
+        </ol>
+      </details>
+
+      <div class="callout">
+        <strong>Less API Note:</strong> Works on a free Google account (with usage limits) or the $7/month Google AI Plus plan. Zero paid API keys.
+      </div>
+
+      <h4>Sources</h4>
+      <ul class="src-list">
+          <li><a href="https://www.youtube.com/watch?v=-_FizlRlfYs" target="_blank" rel="noopener">How To Master Google Gemini in 2026 (Free Course)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=4U6uNznuO98" target="_blank" rel="noopener">The NEW Google Gemini is Insane (Master it in 15 Minutes)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Gb2338YH_d8" target="_blank" rel="noopener">Gemini Skills: Full Tutorial for Beginners + Free Skills</a></li>
+          <li><a href="https://www.youtube.com/watch?v=OiP0YBHLjqo" target="_blank" rel="noopener">Gemini Skills Are Finally Here (Master in 9 Minutes)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=loyrznocM20" target="_blank" rel="noopener">Gems vs. Notebooks in Gemini (When To Use Each)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=AbfheTIO2Ec" target="_blank" rel="noopener">Gemini Neon Is Here (Personally Tested)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Dr222Xcx1xM" target="_blank" rel="noopener">Gemini Agent Is Your NEW Way to Work (Gemini Tasks)</a></li>
+      </ul>
+    </article>
+
+    <article class="lesson">
+      <div class="lesson-header">
+        <h3>Lesson 3.2 — NotebookLM: Study Your Own Sources Without Guessing</h3>
+        <p class="lesson-goal">By the end, you can create a NotebookLM notebook from 2–3 real sources and ask grounded questions with citations.</p>
+      </div>
+        <p>Normal AI chats answer from general internet memory, which can sometimes drift or guess. NotebookLM (and Gemini Notebooks) flips that around: it answers strictly from the documents, PDFs, Google Docs, or links you attach.</p>
+        <p>That makes NotebookLM ideal for beginners studying a manual, comparing product notes, or planning a project. Every answer points back to the exact source passage so you can double-check it.</p>
+        <p>You can also turn your notebook sources into study briefs, outlines, audio overviews, and visual summaries — and connect Google Drive directly so your files stay organized in one place.</p>
+
+      <h4>Key Words</h4>
+      <ul class="kw-list">
+          <li><strong>NotebookLM:</strong> Google&#x27;s free source-grounded research workspace that answers only from the files and links you add.</li>
+          <li><strong>Grounded Answer:</strong> An AI reply backed directly by your uploaded sources instead of general guesses.</li>
+          <li><strong>Citation:</strong> A clickable reference showing which exact source a fact came from.</li>
+      </ul>
+
+      <h4>Hands-On Lab</h4>
+      <ol class="lab-steps">
+          <li>Open NotebookLM in your browser using your free Google account and click <strong>Create New Notebook</strong>.</li>
+          <li>Add 2 to 3 sources on a topic you care about (for example, a PDF manual, a Google Doc of your notes, or 2 web articles).</li>
+          <li>Ask: <code>Summarize the 5 most important takeaways across these sources in plain English, and flag anything where two sources disagree.</code></li>
+          <li>Click one of the source citations in the answer to verify the exact quote.</li>
+      </ol>
+      <div class="callout">
+        <strong>What you should see if it worked:</strong> You should see a clear 5-point summary where every claim links directly to your uploaded sources.
+      </div>
+
+      <h4>Cheat Sheet</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keep This Handy</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Best use case</strong></td><td>Studying manuals, course notes, project briefs, and Google Drive folders.</td></tr>
+            <tr><td><strong>Check citations</strong></td><td>Click the numbered citation markers to verify any important fact.</td></tr>
+            <tr><td><strong>Keep notebooks focused</strong></td><td>Make one notebook per project instead of dumping unrelated files together.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Quick Quiz</h4>
+      <ol class="lab-steps">
+          <li>Why is NotebookLM less likely to make things up than a general chat?</li>
+          <li>How many sources do you need to start a useful notebook?</li>
+          <li>True or False: You need a paid API key to use NotebookLM.</li>
+      </ol>
+      <details>
+        <summary>Answers</summary>
+        <ol class="lab-steps">
+          <li><strong>Q1:</strong> Because it grounds its answers directly in the sources you upload and cites them.</li>
+          <li><strong>Q2:</strong> Even 2–3 focused files or links are enough.</li>
+          <li><strong>Q3:</strong> False. NotebookLM works with a free Google account.</li>
+        </ol>
+      </details>
+
+      <div class="callout">
+        <strong>Less API Note:</strong> Uses NotebookLM on a free Google account (zero paid API keys).
+      </div>
+
+      <h4>Sources</h4>
+      <ul class="src-list">
+          <li><a href="https://www.youtube.com/watch?v=uSVBfyHBiDU" target="_blank" rel="noopener">How to Use Google NotebookLM (Full Tutorial)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=oXmofS-sjwI" target="_blank" rel="noopener">This Gemini/NotebookLM System Will Make You SO Smart It Feels Illegal</a></li>
+          <li><a href="https://www.youtube.com/watch?v=dkNYOlIK7ZI" target="_blank" rel="noopener">Give Me 12 Minutes, I&#x27;ll Make You a Gemini Notebook Pro</a></li>
+          <li><a href="https://www.youtube.com/watch?v=kSLHCrxedkw" target="_blank" rel="noopener">Gemini in Google Workspace: How to Use Gemini in Google Drive</a></li>
+      </ul>
+    </article>
+
+    <article class="lesson">
+      <div class="lesson-header">
+        <h3>Lesson 3.3 — Meet Google Antigravity (agy): Editor, Agents &amp; Built-In Browser</h3>
+        <p class="lesson-goal">By the end, you can explain what Google Antigravity does and how its built-in browser and agent manager help you verify work.</p>
+      </div>
+        <p>Google Antigravity (often shortened to <code>agy</code>) is a 3-in-1 workspace: it combines a code editor, an agent manager for running helpers in parallel, and a built-in browser so agents can actually look at and test what they build.</p>
+        <p>The redesigned Antigravity surfaces what is currently running and what is waiting on you, supports pinned projects, voice conversations with full transcripts, and <code>/swarm</code> mode when you want multiple parallel helpers splitting research or build tasks.</p>
+        <p>A huge chunk of Antigravity works on free tiers, with higher limits on Google AI plans. In TKB Dev&#x27;s multi-lane workflow, Antigravity is the polish-and-check lane — great for reviewing layouts, fixing failed scripts on retry, and verifying pages in a real browser.</p>
+
+      <h4>Key Words</h4>
+      <ul class="kw-list">
+          <li><strong>Google Antigravity (agy):</strong> Google&#x27;s 3-in-1 editor, agent orchestrator, and built-in browser testing workspace.</li>
+          <li><strong>Agent Manager:</strong> The panel inside Antigravity that shows active helpers and highlights anything waiting for your approval.</li>
+          <li><strong>/swarm:</strong> An Antigravity command that splits a larger research or build job across parallel worker agents.</li>
+          <li><strong>Built-In Browser Testing:</strong> Letting the agent open your web page inside Antigravity to check for visual or layout bugs.</li>
+      </ul>
+
+      <h4>Hands-On Lab</h4>
+      <ol class="lab-steps">
+          <li>Download and open Google Antigravity using a personal Google account (note: consumer Google AI plans require a personal Gmail account rather than a Workspace domain account).</li>
+          <li>Create a small empty folder called <code>agy_test</code> and open it in Antigravity.</li>
+          <li>Ask the agent in plain English: <code>Create a single index.html welcome card for a beginner study tracker, then open it in the built-in browser and check that the text is readable.</code></li>
+          <li>Ask one follow-up review prompt: <code>What are your top 2 fixes to make this page cleaner on mobile?</code></li>
+      </ol>
+      <div class="callout">
+        <strong>What you should see if it worked:</strong> You should see a simple HTML file created in your folder, opened in the preview browser, and a short 2-item improvement list waiting for your approval.
+      </div>
+
+      <h4>Cheat Sheet</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keep This Handy</th></tr></thead>
+          <tbody>
+            <tr><td><strong>3-in-1 surface</strong></td><td>Editor + Agent Manager + Built-In Browser in one app.</td></tr>
+            <tr><td><strong>Review prompt</strong></td><td>After any build, ask: &#x27;What are your top fixes for clarity and mobile layout?&#x27;</td></tr>
+            <tr><td><strong>Account tip</strong></td><td>Use a personal Gmail account for consumer Google AI plans in Antigravity.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Quick Quiz</h4>
+      <ol class="lab-steps">
+          <li>What three tools are combined inside Google Antigravity?</li>
+          <li>What is the /swarm feature used for?</li>
+          <li>Why is built-in browser testing helpful for beginners?</li>
+      </ol>
+      <details>
+        <summary>Answers</summary>
+        <ol class="lab-steps">
+          <li><strong>Q1:</strong> A code editor, an agent manager, and a built-in browser for live testing.</li>
+          <li><strong>Q2:</strong> Running a team of parallel worker agents to split research or build tasks.</li>
+          <li><strong>Q3:</strong> The agent can actually see the page and catch broken layouts instead of guessing from code alone.</li>
+        </ol>
+      </details>
+
+      <div class="callout">
+        <strong>Less API Note:</strong> Uses Google Antigravity with a free Google account or flat Google AI subscription. Zero paid API keys.
+      </div>
+
+      <h4>Sources</h4>
+      <ul class="src-list">
+          <li><a href="https://www.youtube.com/watch?v=7I8B7CQky0Y" target="_blank" rel="noopener">Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=jYWQtG8BBSY" target="_blank" rel="noopener">Google Antigravity, Redesigned</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Sb5IzEUFqso" target="_blank" rel="noopener">Google Antigravity Just Dropped 10 MASSIVE Features (Master in 9 mins)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=HANILv4mTzk" target="_blank" rel="noopener">Google Antigravity: 7 Ways to Run AI Agents (and When NOT to)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=QjbubjsKqYc" target="_blank" rel="noopener">Google&#x27;s New Antigravity For Knowledge Work</a></li>
+          <li><a href="https://www.youtube.com/watch?v=wr_RP850CIY" target="_blank" rel="noopener">What Googlers built with Gemini 4 Neon</a></li>
+      </ul>
+    </article>
+
+    <nav class="pager" aria-label="Module navigation">
+      <a class="btn btn-ghost" href="module-2.html">&larr; Module 2</a>
+      <a class="btn btn-primary" href="module-4.html">Next: Module 4 &rarr;</a>
+    </nav>
+
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
-      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+      <div>
+        <strong>TKB Dev</strong> &middot; Free Beginner AI &amp; Coding Course (v2) &middot; Last updated: Dec 2026
+      </div>
+      <div class="footer-links">
+        <a href="https://tkbdev.com" target="_blank" rel="noopener">tkbdev.com &#8599;</a>
+        <a href="index.html#modules">Modules</a>
+        <a href="playlists.html">Research Playlists</a>
+        <a href="cheatsheet.html">Cheat Sheet</a>
+        <a href="glossary.html">Glossary</a>
+      </div>
     </div>
   </footer>
 </body>

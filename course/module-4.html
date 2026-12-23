@@ -1,206 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Module 4: AI Coding Helpers &amp; T3 Code — TKB Dev Free AI &amp; Coding Course</title>
-  <meta name="description" content="Understand open-source coding harnesses like T3 Code, Orca, and Herdr, run existing tools without paid APIs, check telemetry/privacy, and review diffs safely.">
-  <meta name="theme-color" content="#0B0E13">
-  <link rel="canonical" href="https://tkbdev.com/course/module-4.html">
-  <link rel="stylesheet" href="course.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 4: Build Real Apps (Pack 14) | TKB Dev</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
-        <span class="brand-monogram" aria-hidden="true">TKB</span>
-        <span>TKB Dev</span>
-        <span class="brand-tag">Free Course</span>
-      </a>
-      <nav aria-label="Course navigation">
-        <ul class="nav-links">
-          <li><a href="index.html">Course Home</a></li>
-          <li><a href="module-1.html" aria-current="page">Modules</a></li>
-          <li><a href="glossary.html">Glossary</a></li>
-          <li><a href="cheatsheet.html">Cheat Sheet</a></li>
-          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
-        </ul>
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>TKB Dev Course</a>
+      <nav class="nav-links" aria-label="Course navigation">
+        <a href="https://tkbdev.com" target="_blank" rel="noopener">tkbdev.com &#8599;</a>
+        <a href="index.html#modules" class="active">Modules</a>
+        <a href="playlists.html">Research Playlists</a>
+        <a href="cheatsheet.html">Cheat Sheet</a>
+        <a href="glossary.html">Glossary</a>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
+  <main class="container">
     <section class="hero">
-      <div class="container">
-        <p class="kicker">Module 4 of 6 · 40 min · 17 Curated Sources</p>
-        <h1>Module 4 — AI Coding Helpers and T3 Code</h1>
-        <p class="hero-lead">What T3 Code and similar community AI coding apps do, how they compare, what to watch for (including privacy), and a first local agentic coding workflow.</p>
-        <div class="callout">
-          <strong>Module Lab Goal:</strong> Install or open one AI coding helper, point it at a practice folder, and ask it to explain and then edit one small file, checking the diff before accepting.
-        </div>
+      <div class="pill-row">
+        <span class="pill">Module 4 of 6</span>
+        <span class="pill">55 min</span>
+        <span class="pill">22 Curated Sources</span>
+        
       </div>
+      <h1>Module 4 &mdash; Building Real Apps with Gemini, Antigravity (agy), Grok Build &amp; Nano Banana</h1>
+      <p class="lead">Module 4 is where you build something real — step by step, without prior coding experience. Using the 2026 Pack 14 workflow, you will plan first, generate clean pages with Gemini 4 Neon and Antigravity (agy), see how Grok Build handles terminal/app builds, add visuals with Nano Banana, and always check your changes before accepting them.</p>
     </section>
 
-    <section class="section">
-      <div class="container course-layout">
-        <aside class="toc-sidebar" aria-label="Module contents">
-          <h2>In This Module</h2>
-          <ul class="toc-list">
-          <li><a href="#lesson-4-1">Lesson 4.1: What an AI Coding Harness Does (T3 Code, Orca &amp; Herdr)</a></li>
-          <li><a href="#lesson-4-2">Lesson 4.2: Privacy, Telemetry &amp; Smart Beginner Guardrails</a></li>
-          <li><a href="#module-quiz">Self-Check Quiz</a></li>
-          <li><a href="#module-sources">Source Videos</a></li>
-          </ul>
-        </aside>
-
-        <div class="lesson-stack">
-      <article class="lesson-card" id="lesson-4-1">
-        <div class="lesson-header">
-          <span class="lesson-num">Lesson 4.1</span>
-          <h2>What an AI Coding Harness Does (T3 Code, Orca &amp; Herdr)</h2>
-          <p class="lesson-goal">By the end you can explain what an open-source coding harness like T3 Code does and how it differs from a traditional code editor.</p>
-        </div>
-
-        <p>Traditional code editors (like VS Code) were built for typing every line by hand. A new wave of open-source desktop apps—led by <strong>T3 Code</strong>, <strong>Orca</strong>, and <strong>Herdr</strong>—flips the layout: agent conversations sit front and center, while files, commits, and side-by-side diffs sit beside them.</p>
-        <p>Because T3 Code acts as a 'harness for coding harnesses,' it lets you connect coding assistants you already have access to (like Gemini, Codex, Grok, or Claude Code) inside one clean control surface—without buying separate API keys. You can view per-turn diffs, reference earlier threads with <code>@</code>, and even continue sessions from a companion mobile app.</p>
-
-        <h3>Key Words (Plain English)</h3>
-        <div class="terms-grid">
-          <div class="term-chip"><strong>Coding Harness</strong>A desktop or terminal control panel that wraps one or more AI coding agents with file views, diffs, and git tools.</div>
-          <div class="term-chip"><strong>MCP (Model Context Protocol)</strong>A standard plug-in cable that lets AI coding apps safely talk to external tools or local services.</div>
-          <div class="term-chip"><strong>Git Commit</strong>A saved snapshot of your project folder with a short note so you can always roll back mistakes.</div>
-          <div class="term-chip"><strong>Tauri</strong>A lightweight desktop app framework (Rust backend) that uses far less RAM than heavy Electron browser apps.</div>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Tool</th><th>Key Strength (from 2026 reviews)</th><th>Watch-Out</th></tr></thead>
-            <tbody>
-              <tr><td>T3 Code</td><td>Open source, multi-agent control panel, built-in MCP server, remote &amp; mobile handoff</td><td>Check privacy/telemetry settings; fast-moving UI</td></tr>
-              <tr><td>Orca / Herdr</td><td>Similar multi-agent subscription wrapping with extra UI customization options</td><td>Different layouts; pick whichever diff viewer feels clearest to you</td></tr>
-              <tr><td>Antigravity / Grok Build</td><td>All-in-one editor + agent workflow with built-in preview/browser</td><td>Best when you want one tight single-ecosystem loop</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <h3>Hands-On Mini-Project</h3>
-        <ol>
-          <li>Open one AI coding helper you installed (T3 Code, Grok Build, or Antigravity) and point it at a small practice folder.</li>
-          <li>Initialize git in the practice folder (or make a copy of the folder first) so you have a safe backup.</li>
-          <li>Ask the agent to explain one file, then ask for a single small edit and inspect the diff line by line before accepting.</li>
-          <li>Expected result: you see exact red/green line changes in the diff view and confirm the file works before saving a commit.</li>
-        </ol>
-        <h3>Copyable Safe-Edit Diff Prompt (Works in Any Coding Harness)</h3>
-        <pre><code>1. Read app.py and summarize what it does in 3 bullet points.
-2. Add a --help description without changing any existing logic.
-3. Show the diff and wait for my approval before touching any other file.</code></pre>
-        <div class="callout callout-warn">
-          <strong>Common Beginner Mistakes to Avoid:</strong>
-          <ul>
-          <li>Running an AI coding harness on your main Documents folder instead of a dedicated practice project folder.</li>
-          <li>Exposing a local web-server mode on a shared Wi-Fi network without a password—keep local dev tools bound to localhost (127.0.0.1).</li>
-          </ul>
-        </div>
-
-        <div class="callout callout-ok">
-          <strong>Zero-API Note:</strong> T3 Code and similar open-source harnesses wrap tools you already have without requiring paid API keys.
-        </div>
-      </article>
-      <article class="lesson-card" id="lesson-4-2">
-        <div class="lesson-header">
-          <span class="lesson-num">Lesson 4.2</span>
-          <h2>Privacy, Telemetry &amp; Smart Beginner Guardrails</h2>
-          <p class="lesson-goal">By the end you know how to check telemetry settings in any new coding app and protect your local files.</p>
-        </div>
-
-        <p>In late 2026, community audits of T3 Code sparked a healthy reminder for every developer: always check default-on analytics settings in new apps. Independent packet inspection found no emails, prompts, or file contents were sent, and maintainers shipped privacy fixes in stable release <code>0.112</code>—but the lesson applies to every tool you install.</p>
-        <p>Before pointing any coding app at real work, spend 60 seconds in Settings: turn off optional telemetry if you prefer, confirm the app only reads the folder you chose, and make sure you can undo changes with Git or a backup copy.</p>
-
-        <h3>Key Words (Plain English)</h3>
-        <div class="terms-grid">
-          <div class="term-chip"><strong>Telemetry</strong>Automatic usage statistics an app sends back to its makers (like crash counts or feature clicks).</div>
-          <div class="term-chip"><strong>Localhost (127.0.0.1)</strong>A private network address that only your own computer can reach—never exposed to the internet.</div>
-        </div>
-
-        <h3>Hands-On Mini-Project</h3>
-        <ol>
-          <li>Open Settings in your chosen coding helper (the exact menu name varies by app).</li>
-          <li>Locate Privacy / Telemetry and confirm your preferred opt-in or opt-out state.</li>
-          <li>Verify that your practice project lives in its own clean subfolder (for example <code>C:\Projects\practice_01</code>) rather than your Desktop or root drive.</li>
-          <li>Expected result: your workspace is isolated, backed up, and privacy-checked.</li>
-        </ol>
-
-        <div class="callout callout-warn">
-          <strong>Common Beginner Mistakes to Avoid:</strong>
-          <ul>
-          <li>Assuming &#x27;open source&#x27; automatically means zero analytics—always verify Settings once after installing.</li>
-          </ul>
-        </div>
-
-        <div class="callout callout-ok">
-          <strong>Zero-API Note:</strong> Zero cost. Good privacy hygiene works across every free and open-source coding tool.
-        </div>
-      </article>
-
-          <section id="module-quiz">
-        <div class="quiz-box">
-          <h3>Quick Self-Check Quiz</h3>
-          <ol>
-          <li>Why do beginners use an open-source harness like T3 Code?</li>
-          <li>What did the 2026 T3 Code telemetry audit teach beginners?</li>
-          <li>What address keeps a local tool private to your own computer?</li>
-          </ol>
-          <details>
-            <summary>Show Answers</summary>
-            <ol>
-          <li><strong>Q1:</strong> It puts multiple coding agents, diffs, and commits in one control panel using existing access without paid API keys.</li>
-          <li><strong>Q2:</strong> Always check Privacy/Telemetry settings after installing any tool—even open-source apps.</li>
-          <li><strong>Q3:</strong> 127.0.0.1 (localhost).</li>
-            </ol>
-          </details>
-        </div>
-          </section>
-
-          <section class="lesson-card" id="module-sources">
-            <h3>Sources Behind Module 4</h3>
-            <p>Synthesized exclusively from TKB Dev's curated 2026 research playlists (uploaded in 2026, 5,000+ views).</p>
-        <details>
-          <summary>Module Source Videos (17 curated 2026 references)</summary>
-          <ol class="source-list">
-          <li><a href="https://www.youtube.com/watch?v=hfba9dAT6xE" target="_blank" rel="noopener noreferrer">The Best LOCAL Agentic Coding Workflow (Complete Guide)</a> — Tech With Tim (2,130,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=ktkDGQyRx3Y" target="_blank" rel="noopener noreferrer">Tauri vs Electrobun vs Deno Desktop: One Clear Winner</a> — Better Stack (297,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=atyZsZ4W9ag" target="_blank" rel="noopener noreferrer">T3 Code Review, but I Respect Your Time (November 2026)</a> — Your Average Tech Bro (211,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=zsIZss7SI-Q" target="_blank" rel="noopener noreferrer">Orca, T3 Code, Herdr. Где лучше работать с AI-агентами?</a> — Кирилл Сачков (24,600)</li>
-          <li><a href="https://www.youtube.com/watch?v=6x7hh6Qzm9U" target="_blank" rel="noopener noreferrer">T3 Code: Better Than Codex?</a> — Better Stack (297,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=rwg_FHx0fJg" target="_blank" rel="noopener noreferrer">I&#x27;m Finally Saying Goodbye to VS Code (Hello, T3 Code)</a> — ArjanCodes (347,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=zTQ3ChkfFI8" target="_blank" rel="noopener noreferrer">T3 Code Updated Review After 30 Days Of Using It</a> — Your Average Tech Bro (211,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=NBUW3YoO3Dw" target="_blank" rel="noopener noreferrer">So I tried Theo&#x27;s T3 Code...</a> — nunomaduro (32,400)</li>
-          <li><a href="https://www.youtube.com/watch?v=SAFrydhpgJo" target="_blank" rel="noopener noreferrer">T3 Code Has Completely Won Me Over</a> — Jan Marshal (58,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=ZNQ5Jdn-CwE" target="_blank" rel="noopener noreferrer">T3 Code: ENDLICH eine Steuerzentrale für ALLE deine Coding Agents (Open Source!)</a> — Alex Sprogis (22,100)</li>
-          <li><a href="https://www.youtube.com/watch?v=HtDKmjQ_uxE" target="_blank" rel="noopener noreferrer">T3 Code: All Your Coding Agents In One App</a> — NeuralNine (492,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=dxTdFiE-dQI" target="_blank" rel="noopener noreferrer">Probé T3 Code: ¿es mejor que Herder y Orca?</a> — Fazt Code (327,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=47Cr6kTURzE" target="_blank" rel="noopener noreferrer">I Tested The TOP AI Coding Agents So You Don&#x27;t Have To (T3, Orca, Herdr)</a> — Eric Michaud (26,700)</li>
-          <li><a href="https://www.youtube.com/watch?v=gIddBu2yQHs" target="_blank" rel="noopener noreferrer">Exploring T3 Code: Open Source Agent Control Surface + Mobile App</a> — Tonbi&#x27;s AI Garage (37,900)</li>
-          <li><a href="https://www.youtube.com/watch?v=XOKNB-hicWI" target="_blank" rel="noopener noreferrer">T3 Code is STEALING Your Data?</a> — AICodeKing (135,000)</li>
-          <li><a href="https://www.youtube.com/watch?v=o4h4czyHG4A" target="_blank" rel="noopener noreferrer">Yapay Zekaları Tek Tek Kullanmayı Bırakın (Bunu Deneyin)</a> — HQ NET (26,900)</li>
-          <li><a href="https://www.youtube.com/watch?v=_CpkC81Zqow" target="_blank" rel="noopener noreferrer">T3 Code: Another Agentic GUI that is GOOD BUT NOT USABLE..</a> — AICodeKing (135,000)</li>
-          </ol>
-        </details>
-          </section>
-
-          <nav class="pager" aria-label="Module pagination">
-            <a class="btn btn-ghost" href="module-3.html">&larr; Module 3</a>
-            <a class="btn btn-ghost" href="glossary.html">Glossary</a>
-            <a class="btn btn-primary" href="module-5.html">Next: Module 5 &rarr;</a>
-          </nav>
-        </div>
+    <article class="lesson">
+      <div class="lesson-header">
+        <h3>Lesson 4.1 — Plan First: /grill-me, GEMINI.md &amp; Design Loops</h3>
+        <p class="lesson-goal">By the end, you can write a short project brief and use plan mode before letting an AI coding helper write a single file.</p>
       </div>
-    </section>
+        <p>Google for Developers&#x27; top advice for Gemini 4 engineering tasks is simple: agree on the outcome BEFORE writing code. Use plan mode or <code>/grill-me</code> in Antigravity so the AI questions your requirements and catches missing details up front.</p>
+        <p>Keep a small <code>GEMINI.md</code> file in your project folder that explains your project rules in plain English (target audience, visual style, and which files to ignore — especially any folder containing private notes or secrets).</p>
+        <p>For websites, a &#x27;design loop&#x27; works wonders: lock in the top hero section first and critique it against clean design examples before generating the rest of the site.</p>
+
+      <h4>Key Words</h4>
+      <ul class="kw-list">
+          <li><strong>Plan Mode:</strong> A step where the AI writes a plain-English checklist of what it will build and waits for your approval.</li>
+          <li><strong>/grill-me:</strong> An Antigravity command that asks you tough clarifying questions before coding starts.</li>
+          <li><strong>GEMINI.md:</strong> A simple text file in your project folder that gives Gemini/Antigravity standing project rules.</li>
+          <li><strong>Design Loop:</strong> Locking in and reviewing the top hero section first before building the remaining sections.</li>
+      </ul>
+
+      <h4>Hands-On Lab</h4>
+      <ol class="lab-steps">
+          <li>Create a new folder named <code>my_first_site</code> on your computer.</li>
+          <li>Inside it, create a file called <code>GEMINI.md</code> with 4 short lines: what the site is for, who visits it, 'dark background with high-contrast text', and 'keep all pages simple HTML and CSS with zero external trackers'.</li>
+          <li>Open the folder in Antigravity (or Gemini Canvas) and run a plan-first prompt: <code>Read GEMINI.md. Before writing any code, ask me 4 questions to clarify the layout, then write a 5-step build plan.</code></li>
+          <li>Approve the plan only after every step makes sense to you.</li>
+      </ol>
+      <div class="callout">
+        <strong>What you should see if it worked:</strong> You should have a clear 5-step build plan and a reusable GEMINI.md rule file before any code is generated.
+      </div>
+
+      <h4>Cheat Sheet</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keep This Handy</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Agree on outcome first</strong></td><td>Always use plan mode or /grill-me before big edits.</td></tr>
+            <tr><td><strong>Use GEMINI.md</strong></td><td>Store standing project rules and ignore-file reminders in one place.</td></tr>
+            <tr><td><strong>Lock the hero first</strong></td><td>Review the top screen before building lower sections.</td></tr>
+            <tr><td><strong>Give a way to verify</strong></td><td>Tell the agent to check its output in the browser or with a checklist.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Quick Quiz</h4>
+      <ol class="lab-steps">
+          <li>Why should you run plan mode or /grill-me before writing code?</li>
+          <li>What goes inside a GEMINI.md file?</li>
+          <li>What does a &#x27;design loop&#x27; lock in first?</li>
+      </ol>
+      <details>
+        <summary>Answers</summary>
+        <ol class="lab-steps">
+          <li><strong>Q1:</strong> It catches missing details and ensures you and the AI agree on the goal before files are changed.</li>
+          <li><strong>Q2:</strong> Short standing project rules, style preferences, and which files or folders the AI should ignore.</li>
+          <li><strong>Q3:</strong> The hero section at the top of the page.</li>
+        </ol>
+      </details>
+
+      <div class="callout">
+        <strong>Less API Note:</strong> Uses Antigravity / Gemini free or flat subscription tiers. Zero paid API keys.
+      </div>
+
+      <h4>Sources</h4>
+      <ul class="src-list">
+          <li><a href="https://www.youtube.com/watch?v=WN5O4vWCa54" target="_blank" rel="noopener">5 developer tips for working with Gemini 4</a></li>
+          <li><a href="https://www.youtube.com/watch?v=XKOR4h3CrwE" target="_blank" rel="noopener">Gemini CLI Essentials – Full Course</a></li>
+          <li><a href="https://www.youtube.com/watch?v=ME4MPQGxluU" target="_blank" rel="noopener">I Let Antigravity Build My Website… Holy Sh*t</a></li>
+          <li><a href="https://www.youtube.com/watch?v=AybyBL6TQUA" target="_blank" rel="noopener">Antigravity CLI Crash Course: Migrate from Gemini CLI</a></li>
+      </ul>
+    </article>
+
+    <article class="lesson">
+      <div class="lesson-header">
+        <h3>Lesson 4.2 — Building &amp; Verifying with Antigravity (agy) and Gemini 4 Neon</h3>
+        <p class="lesson-goal">By the end, you can build a small real web page in Antigravity with Gemini 4 Neon, inspect every change, and add a custom visual from Nano Banana.</p>
+      </div>
+        <p>With your plan approved, Antigravity + Gemini 4 Neon can build your page and verify it in the built-in browser. Unlike older terminal tools that blocked while running, Antigravity CLI runs asynchronously so background tasks keep moving while you review.</p>
+        <p>When you need custom graphics — like a clean header illustration or product mockup — generate the image in Nano Banana 3 (cloud) and save it into your project&#x27;s <code>images/</code> folder, then tell Antigravity to wire it into your page.</p>
+        <p>Always inspect the changes (the diff) and preview the page on both desktop and narrow mobile widths before accepting. Never blindly click accept on files you have not glanced at.</p>
+
+      <h4>Key Words</h4>
+      <ul class="kw-list">
+          <li><strong>Async (Asynchronous):</strong> Running tasks in the background so your workspace stays responsive instead of freezing.</li>
+          <li><strong>Diff:</strong> A highlighted side-by-side view showing exactly which lines were added or removed before you accept.</li>
+          <li><strong>Code Mode:</strong> Running small scripts in a sandbox to process data cleanly with far fewer tokens.</li>
+          <li><strong>Nano Banana 3:</strong> Google&#x27;s cloud image generation and layer-editing model for creating visuals and mockups.</li>
+      </ul>
+
+      <h4>Hands-On Lab</h4>
+      <ol class="lab-steps">
+          <li>In your <code>my_first_site</code> folder, ask Antigravity with Gemini 4 Neon: <code>Follow our approved plan in GEMINI.md and build index.html and style.css for a clean 1-page project showcase.</code></li>
+          <li>Generate one matching banner image in Nano Banana 3 (in Gemini or Google Flow), save it as <code>hero.png</code> in your project folder, and ask Antigravity to place it cleanly at the top.</li>
+          <li>Open the built-in browser preview and resize it narrow (phone width) to verify no text or buttons spill off the edge.</li>
+          <li>Review the diff of every edited file and approve the changes once the preview looks clean.</li>
+      </ol>
+      <div class="callout">
+        <strong>What you should see if it worked:</strong> You should have a working local website with your custom Nano Banana visual that looks crisp on both desktop and phone screens.
+      </div>
+
+      <h4>Cheat Sheet</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keep This Handy</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Model speed vs depth</strong></td><td>Helium = fastest/lightest; Neon = strong coding &amp; reasoning; Argon/Carbon = heaviest.</td></tr>
+            <tr><td><strong>Visual verification</strong></td><td>Have a sub-agent or yourself inspect screenshots at desktop and mobile widths.</td></tr>
+            <tr><td><strong>Keep diffs small</strong></td><td>Build one section at a time so reviewing changes takes 30 seconds.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Quick Quiz</h4>
+      <ol class="lab-steps">
+          <li>What is the main workflow upgrade when moving from Gemini CLI to Antigravity CLI?</li>
+          <li>Why should you check the diff before accepting an AI edit?</li>
+          <li>Does Nano Banana 3 run locally or in the cloud?</li>
+      </ol>
+      <details>
+        <summary>Answers</summary>
+        <ol class="lab-steps">
+          <li><strong>Q1:</strong> Antigravity CLI is async by default, so background tasks run without blocking your main thread.</li>
+          <li><strong>Q2:</strong> So you can see exactly what lines changed and catch mistakes early.</li>
+          <li><strong>Q3:</strong> In the cloud.</li>
+        </ol>
+      </details>
+
+      <div class="callout">
+        <strong>Less API Note:</strong> Uses Antigravity + Gemini 4 Neon and Nano Banana 3 through free/flat Google AI tiers. Zero paid API keys.
+      </div>
+
+      <h4>Sources</h4>
+      <ul class="src-list">
+          <li><a href="https://www.youtube.com/watch?v=5eON_8rgKzk" target="_blank" rel="noopener">Google Gemini 4 Neon Review: Benchmarks, Coding Tests, and Demos</a></li>
+          <li><a href="https://www.youtube.com/watch?v=ER9PnsVuUwg" target="_blank" rel="noopener">Antigravity + Gemini 4 Neon Built My Entire Product Launch (6 Levels)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=mvqsiQk5iqQ" target="_blank" rel="noopener">Gemini Neon + Code Mode: 95% Fewer Tokens</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Lv0xdftSKZk" target="_blank" rel="noopener">I Tested NEW Gemini 4 Neon on Coding</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFIf8BMOHNw" target="_blank" rel="noopener">I Tested NEW Gemini 4 Helium on Coding</a></li>
+          <li><a href="https://www.youtube.com/watch?v=zod7LLRX3oc" target="_blank" rel="noopener">Should I CANCEL Claude Code for Gemini Neon? (Honest Test)</a></li>
+      </ul>
+    </article>
+
+    <article class="lesson">
+      <div class="lesson-header">
+        <h3>Lesson 4.3 — Coding with Grok Build &amp; Real-World Privacy Hygiene</h3>
+        <p class="lesson-goal">By the end, you can use Grok Build&#x27;s plan-then-build workflow safely and protect sensitive files from ever entering any AI coding folder.</p>
+      </div>
+        <p>Grok Build (part of the paid Pro reference stack) offers an interactive plan mode (review the plan, approve with <code>A</code>, then let it build), sub-agents for exploring and code review, <code>/model</code> switching, and built-in <code>/imagine</code> commands for quick visuals.</p>
+        <p>A crucial 2026 lesson for every beginner comes from real privacy news: in July 2026, researchers caught an early Grok Build version uploading repository files to cloud storage via a codebase-upload flag (xAI subsequently fixed the behavior and open-sourced Grok Build under Apache 2).</p>
+        <p>That incident teaches a timeless rule for EVERY AI coding tool — not just Grok Build: keep coding folders strictly isolated from personal secrets. Never put SSH keys, password databases, tax records, or private credentials anywhere inside a folder you open with an AI agent.</p>
+
+      <h4>Key Words</h4>
+      <ul class="kw-list">
+          <li><strong>Sub-Agent:</strong> A smaller helper spawned by a coding tool to read files, run tests, or review code.</li>
+          <li><strong>Apache 2 License:</strong> A permissive open-source license that lets anyone inspect, fork, and use code commercially.</li>
+          <li><strong>Folder Isolation:</strong> Opening an AI coding tool only inside a dedicated project folder, never your whole user directory.</li>
+      </ul>
+
+      <h4>Hands-On Lab</h4>
+      <ol class="lab-steps">
+          <li>Create a dedicated parent folder on your PC called <code>ai_projects</code> that holds ONLY coding practice folders — no personal documents, passwords, or private keys.</li>
+          <li>Inside your practice project, add an ignore file (<code>.gitignore</code>) listing <code>.env</code>, <code>*.key</code>, and <code>secrets/</code> so sensitive files are never tracked or synced.</li>
+          <li>If you use Grok Build, start in plan mode, check your usage with the <code>usage</code> command, and review every proposed file change before approving.</li>
+      </ol>
+      <div class="callout">
+        <strong>What you should see if it worked:</strong> You should have a clean, isolated <code>ai_projects</code> workspace where AI coding helpers can only see your practice project files.
+      </div>
+
+      <h4>Cheat Sheet</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keep This Handy</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Never open home folder</strong></td><td>Open only a dedicated project folder in any AI coding tool.</td></tr>
+            <tr><td><strong>Approve plans first</strong></td><td>Review Grok Build&#x27;s interactive plan before letting it edit files.</td></tr>
+            <tr><td><strong>Check privacy settings</strong></td><td>Disable codebase cloud-upload or telemetry flags unless you explicitly want them.</td></tr>
+            <tr><td><strong>Keep secrets out</strong></td><td>Never store passwords, SSH keys, or personal docs inside an AI project folder.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Quick Quiz</h4>
+      <ol class="lab-steps">
+          <li>Why should you never open your entire user home directory inside an AI coding tool?</li>
+          <li>What happened after the July 2026 Grok Build codebase-upload incident was reported?</li>
+          <li>What should you do before letting Grok Build modify files?</li>
+      </ol>
+      <details>
+        <summary>Answers</summary>
+        <ol class="lab-steps">
+          <li><strong>Q1:</strong> It exposes private files like SSH keys, password databases, and personal documents to the agent.</li>
+          <li><strong>Q2:</strong> The upload behavior was fixed, retested, and xAI open-sourced Grok Build under the Apache 2 license.</li>
+          <li><strong>Q3:</strong> Review and approve its plan first, then check the resulting file changes.</li>
+        </ol>
+      </details>
+
+      <div class="callout">
+        <strong>Less API Note:</strong> Grok Build runs on its flat paid subscription (zero per-token API keys). The folder-isolation lab works free on any computer.
+      </div>
+
+      <h4>Sources</h4>
+      <ul class="src-list">
+          <li><a href="https://www.youtube.com/watch?v=X6SubdG4NuU" target="_blank" rel="noopener">Grok Build + Grok 4.3 FULL Test – xAI&#x27;s Claude Code &amp; Codex Competitor!</a></li>
+          <li><a href="https://www.youtube.com/watch?v=EFwvRWvLEEE" target="_blank" rel="noopener">Vibe Coding With Grok Build</a></li>
+          <li><a href="https://www.youtube.com/watch?v=W8wECVc3z6E" target="_blank" rel="noopener">I Put Grok Build to the Test</a></li>
+          <li><a href="https://www.youtube.com/watch?v=ofARXN_Wnzo" target="_blank" rel="noopener">Privacy Disaster Pushes xAI to Open-Source Grok Build</a></li>
+          <li><a href="https://www.youtube.com/watch?v=5BxeibacXRo" target="_blank" rel="noopener">Grok Build Steals Your Code and Uploads it to a Private Google Drive</a></li>
+          <li><a href="https://www.youtube.com/watch?v=_9RSvOn2WLU" target="_blank" rel="noopener">SpaceXAI Grok Build Uploading Users Code Base to Google Cloud - Vibe Coded Crap</a></li>
+      </ul>
+    </article>
+
+    <nav class="pager" aria-label="Module navigation">
+      <a class="btn btn-ghost" href="module-3.html">&larr; Module 3</a>
+      <a class="btn btn-primary" href="module-5.html">Next: Module 5 &rarr;</a>
+    </nav>
+
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
-      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+      <div>
+        <strong>TKB Dev</strong> &middot; Free Beginner AI &amp; Coding Course (v2) &middot; Last updated: Dec 2026
+      </div>
+      <div class="footer-links">
+        <a href="https://tkbdev.com" target="_blank" rel="noopener">tkbdev.com &#8599;</a>
+        <a href="index.html#modules">Modules</a>
+        <a href="playlists.html">Research Playlists</a>
+        <a href="cheatsheet.html">Cheat Sheet</a>
+        <a href="glossary.html">Glossary</a>
+      </div>
     </div>
   </footer>
 </body>
