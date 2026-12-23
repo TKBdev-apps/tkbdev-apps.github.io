@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 2: Grok Bot &amp; Grok Build — TKB Dev Free AI &amp; Coding Course</title>
+  <meta name="description" content="Set up Grok Bot teammates, event-driven routines, free marketplace skills, daily memory backups, and use Grok Build to make clean code edits.">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/course/module-2.html">
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
+        <span class="brand-monogram" aria-hidden="true">TKB</span>
+        <span>TKB Dev</span>
+        <span class="brand-tag">Free Course</span>
+      </a>
+      <nav aria-label="Course navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Course Home</a></li>
+          <li><a href="module-1.html" aria-current="page">Modules</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="cheatsheet.html">Cheat Sheet</a></li>
+          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Module 2 of 6 · 45 min · 20 Curated Sources</p>
+        <h1>Module 2 — Grok Bot and Grok Build</h1>
+        <p class="hero-lead">Meet Grok Bot as a beginner: chats, agents/teammates, skills, routines and updates. Then Grok Build for writing and changing code with AI help.</p>
+        <div class="callout">
+          <strong>Module Lab Goal:</strong> Set up one simple Grok Bot helper with a clear job and rules for when it must stop and ask, and ask Grok Build to make one tiny change in a practice project.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container course-layout">
+        <aside class="toc-sidebar" aria-label="Module contents">
+          <h2>In This Module</h2>
+          <ul class="toc-list">
+          <li><a href="#lesson-2-1">Lesson 2.1: Grok Bot Basics: Teammates, Marketplace &amp; Event Triggers</a></li>
+          <li><a href="#lesson-2-2">Lesson 2.2: Protecting Your Bot Memory with a Free Private Backup</a></li>
+          <li><a href="#lesson-2-3">Lesson 2.3: Grok Build: Unified Coding &amp; Design-System-First Workflow</a></li>
+          <li><a href="#module-quiz">Self-Check Quiz</a></li>
+          <li><a href="#module-sources">Source Videos</a></li>
+          </ul>
+        </aside>
+
+        <div class="lesson-stack">
+      <article class="lesson-card" id="lesson-2-1">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 2.1</span>
+          <h2>Grok Bot Basics: Teammates, Marketplace &amp; Event Triggers</h2>
+          <p class="lesson-goal">By the end you can set up a Grok Bot helper with a clear job and know why event-driven triggers beat blind schedules.</p>
+        </div>
+
+        <p>Grok Bot turns chat into an always-ready teammate that can follow saved instructions, run routines, and use tools from the free Grok Bot marketplace (<code>x.ai/bot/marketplace</code>). Recent updates added event-driven routines—meaning a routine wakes up only when something actually happens (like an incoming email or message) instead of burning usage on an empty timer.</p>
+        <p>Another major update is code mode for routines, which lets Grok Bot write small helper scripts that run noticeably faster than step-by-step guessing. And if a site blocks cloud browsers, Grok Bot includes a settings toggle that lets it browse from your own computer's IP with your permission.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>Routine</strong>A saved task Grok Bot runs on a schedule or when a specific trigger event happens.</div>
+          <div class="term-chip"><strong>Event Trigger</strong>A &#x27;when X happens, do Y&#x27; rule that only runs when needed, saving usage limits.</div>
+          <div class="term-chip"><strong>Marketplace</strong>The free directory at x.ai/bot/marketplace where you can browse ready-made Grok Bot skills.</div>
+          <div class="term-chip"><strong>Stop-and-Ask Rule</strong>A safety line in your prompt requiring the bot to ask for your approval before sending, deleting, or buying anything.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Open Grok Bot and browse one free skill in <code>x.ai/bot/marketplace</code> to see how instructions are structured.</li>
+          <li>Start a new Grok Bot helper and paste the prompt below to give it one clear job and a strict stop-and-ask rule.</li>
+          <li>Test it by pasting three messy to-do notes and asking it to group them by priority.</li>
+          <li>Expected result: the bot returns a clean 3-bucket list and stops to ask before taking any external action.</li>
+        </ol>
+        <h3>Copyable Grok Bot Helper Setup Prompt</h3>
+        <pre><code>Role: Daily Task Organizer for my personal workflow.
+Job: Turn raw notes into 3 buckets: Today (max 3), This Week, and Later.
+Rules:
+- Keep every item under 12 words.
+- Never send emails, delete files, or make purchases without asking me first.
+- If a task is missing a deadline, ask me before guessing.</code></pre>
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Running a scheduled routine every hour when an event trigger would only run when new data arrives.</li>
+          <li>Forgetting to back up memories—if a bot computer resets, unbacked-up notes or custom tools can vanish.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> Uses Grok Bot&#x27;s free tier and marketplace. No paid API keys required.
+        </div>
+      </article>
+      <article class="lesson-card" id="lesson-2-2">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 2.2</span>
+          <h2>Protecting Your Bot Memory with a Free Private Backup</h2>
+          <p class="lesson-goal">By the end you can prevent memory loss across Grok Bot sessions using a simple private backup habit.</p>
+        </div>
+
+        <p>A real-world gotcha highlighted in the 2026 Grok Bot community is that bots can lose context over time, do not automatically share knowledge between separate bots, and can lose installed tools if the bot environment resets.</p>
+        <p>The free fix is straightforward: keep your core rules, preferences, and project notes in a plain-text file (for example, inside a free private GitHub repository or a dedicated local/Drive folder) and ask your bot to read it at the start of a project and save updates back.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>Repository (Repo)</strong>A tracked project folder—often hosted free on GitHub—that keeps version history of your files.</div>
+          <div class="term-chip"><strong>Plain Text (.md)</strong>A lightweight Markdown text file any human or AI tool can read without special software.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Create a file called <code>BOT_MEMORY.md</code> in a private folder or free private GitHub repo.</li>
+          <li>Add three sections: <code>My Preferences</code>, <code>Active Projects</code>, and <code>Rules (Never Do)</code>, for example these 10 lines:</li>
+        </ol>
+        <pre><code># BOT_MEMORY.md
+## My Preferences
+- Explain new words in one plain sentence.
+- Keep answers short unless I ask for detail.
+## Active Projects
+- Project name: write the current project and its next step.
+## Rules (Never Do)
+- Ask me before deleting, sending, publishing, or buying anything.
+- Never store passwords, keys, or private details in this file.
+- If unsure, stop and ask before acting.</code></pre>
+        <ol start="3">
+          <li>Paste those 10 lines at the start of a new Grok Bot session and ask it to confirm it understands your rules.</li>
+          <li>Expected result: every new bot session behaves consistently from message one.</li>
+        </ol>
+
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Storing passwords, bank details, or private keys inside a shared prompt or public repo—never put secrets in memory files.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> Uses plain Markdown files and optional free private GitHub storage.
+        </div>
+      </article>
+      <article class="lesson-card" id="lesson-2-3">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 2.3</span>
+          <h2>Grok Build: Unified Coding &amp; Design-System-First Workflow</h2>
+          <p class="lesson-goal">By the end you can use Grok Build to make one small, verified edit to a practice file.</p>
+        </div>
+
+        <p>Cursor and the terminal Grok Build tool unified under the <strong>Grok Build</strong> name—giving you both a fast desktop app and a terminal interface (Grok Build TUI). Together with Grok Bot, they form one clean build-and-test loop.</p>
+        <p>One of the highest-value beginner habits from the corpus is <strong>design-system first</strong>: instead of asking the AI to invent random one-off screens, ask it to create a tiny shared color palette and button style first, then build pages on top of it. Everything looks cohesive and edits stay small.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>Grok Build</strong>The unified AI coding desktop app and terminal tool (formerly Cursor + Grok Build CLI).</div>
+          <div class="term-chip"><strong>Design System</strong>A small shared set of colors, fonts, and spacing rules so every screen matches.</div>
+          <div class="term-chip"><strong>Diff</strong>A line-by-line comparison showing exact lines added (green) and removed (red) before you accept a change.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Create a practice folder called <code>hello-grok-build</code> with a 5-line <code>index.html</code> file.</li>
+          <li>Open that folder in Grok Build.</li>
+          <li>Ask Grok Build to make one tiny change using the prompt below, inspect the diff, and accept only if it matches what you asked.</li>
+          <li>Expected result: your HTML file updates cleanly and opens in your browser with the new heading and dark background.</li>
+        </ol>
+        <h3>Copyable Grok Build First-Edit Prompt</h3>
+        <pre><code>Look at index.html in this folder.
+Task: Change the page background to #0B0E13, set text color to #F1F5F9, and add a short welcome paragraph.
+Constraint: Only edit index.html. Show me the diff and explain each change in 1 simple sentence.</code></pre>
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Clicking &#x27;Accept All&#x27; on 15 files without reading the diff.</li>
+          <li>Asking for a full app redesign before testing whether a 5-line edit works.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> Uses Grok Build directly—no separate paid API keys needed.
+        </div>
+      </article>
+
+          <section id="module-quiz">
+        <div class="quiz-box">
+          <h3>Quick Self-Check Quiz</h3>
+          <ol>
+          <li>Why are event-driven routines better than hourly timers in Grok Bot?</li>
+          <li>What is the free way to stop Grok Bot from forgetting your rules across resets?</li>
+          <li>What should you always check before accepting a code change in Grok Build?</li>
+          </ol>
+          <details>
+            <summary>Show Answers</summary>
+            <ol>
+          <li><strong>Q1:</strong> They only run when an actual trigger event happens, saving usage and avoiding unnecessary runs.</li>
+          <li><strong>Q2:</strong> Store your rules and notes in a plain-text Markdown file (such as in a free private GitHub repo or folder) and load/update it.</li>
+          <li><strong>Q3:</strong> The diff—to verify only the intended file and lines were changed.</li>
+            </ol>
+          </details>
+        </div>
+          </section>
+
+          <section class="lesson-card" id="module-sources">
+            <h3>Sources Behind Module 2</h3>
+            <p>Synthesized exclusively from TKB Dev's curated 2026 research playlists (uploaded in 2026, 5,000+ views).</p>
+        <details>
+          <summary>Module Source Videos (20 curated 2026 references)</summary>
+          <ol class="source-list">
+          <li><a href="https://www.youtube.com/watch?v=U3uX115I9sY" target="_blank" rel="noopener noreferrer">Oh no (the new Grok model is good)</a> — Theo - t3․gg (596,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=rdYBjpylJUQ" target="_blank" rel="noopener noreferrer">xAI actually did it... (Grok 4.6)</a> — Matthew Berman (656,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=NzO_kapnI_E" target="_blank" rel="noopener noreferrer">Ultimate GROK Tutorial (How to use Grok 4.3 for Beginners in 2026)</a> — AI Master (361,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=ANgAdOO_Vj4" target="_blank" rel="noopener noreferrer">What&#x27;s new in Grok Bot - Dec 7, 2026</a> — Matt Palmer (64,300)</li>
+          <li><a href="https://www.youtube.com/watch?v=0N6SpnVPwqI" target="_blank" rel="noopener noreferrer">What&#x27;s new in Grok Bot - Dec 15, 2026</a> — Matt Palmer (64,300)</li>
+          <li><a href="https://www.youtube.com/watch?v=7pb-RT4ADA8" target="_blank" rel="noopener noreferrer">Grok Bot Agents - Full Tutorial for Beginners</a> — Sabrina Ramonov 🍄 (484,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=1cWZ7Ekff6E" target="_blank" rel="noopener noreferrer">Use Grok Bot Better Than 99% of People (Full Course)</a> — Greg Isenberg (758,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=QBmgF1kJSK4" target="_blank" rel="noopener noreferrer">7 Grok Bot agents I use every day</a> — How I AI (134,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=Bj709mK0SNM" target="_blank" rel="noopener noreferrer">Grok Bot Just Got 13 NEW Updates (Explained in 7 mins)</a> — Brock Mesarich \| AI for Non Techies (175,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=JSkF1scZFHo" target="_blank" rel="noopener noreferrer">Elon Musk&#x27;s Grok 4.8 Changes Everything - Here&#x27;s Why!</a> — Evolving AI (36,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=G6AwOYT-Gbw" target="_blank" rel="noopener noreferrer">How to Use Grok Bot for Beginners</a> — Kevin Stratvert (4,530,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=x48xbDO6fKo" target="_blank" rel="noopener noreferrer">Grok 4.7: No-Hype Full Review &amp; Testing</a> — Pat Simmons (33,200)</li>
+          <li><a href="https://www.youtube.com/watch?v=Nj7rnWJE92o" target="_blank" rel="noopener noreferrer">Grok Bot Is INSANE! AI Teammates That Actually Do The Work (Full Tutorial)</a> — WorldofAI (263,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=akCTUJhZnZE" target="_blank" rel="noopener noreferrer">25 Grok Bot Hacks That Feel Illegal (Beginner to Pro)</a> — Jordan Rafealov (27,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=JxjTNU_nNI8" target="_blank" rel="noopener noreferrer">Grok Bot just released a MASSIVE update</a> — Alex Finn (258,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=_EA33zKk75w" target="_blank" rel="noopener noreferrer">Cursor Is Now Grok Build: What Actually Changed (and Should You Care?)</a> — The Metaverse Guy (308,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=_cVWs9pPFDI" target="_blank" rel="noopener noreferrer">Agentic Engineering in Grok Bot</a> — Kun Chen (70,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=XvNEYA0SkZk" target="_blank" rel="noopener noreferrer">What&#x27;s new in Grok Bot - Dec 21, 2026</a> — Matt Palmer (64,400)</li>
+          <li><a href="https://www.youtube.com/watch?v=mQBufBvmJ3w" target="_blank" rel="noopener noreferrer">Every Grokbot user should do this immediately</a> — Zach Babiarz (11,900)</li>
+          <li><a href="https://www.youtube.com/watch?v=Yu6zWJ-xh9E" target="_blank" rel="noopener noreferrer">Cursor is now Grok Build</a> — Grok Build (83,600)</li>
+          </ol>
+        </details>
+          </section>
+
+          <nav class="pager" aria-label="Module pagination">
+            <a class="btn btn-ghost" href="module-1.html">&larr; Module 1</a>
+            <a class="btn btn-ghost" href="glossary.html">Glossary</a>
+            <a class="btn btn-primary" href="module-3.html">Next: Module 3 &rarr;</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
+      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

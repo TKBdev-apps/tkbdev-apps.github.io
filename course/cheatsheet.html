@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Printable Cheat Sheet — TKB Dev Free AI &amp; Coding Course</title>
+  <meta name="description" content="1-page printable quick-reference cheat sheet for the TKB Dev Free Beginner AI &amp; Coding Course.">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/course/cheatsheet.html">
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
+        <span class="brand-monogram" aria-hidden="true">TKB</span>
+        <span>TKB Dev</span>
+        <span class="brand-tag">Free Course</span>
+      </a>
+      <nav aria-label="Course navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Course Home</a></li>
+          <li><a href="module-1.html">Modules</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="cheatsheet.html" aria-current="page">Cheat Sheet</a></li>
+          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">1-Page Printable Quick Reference</p>
+        <h1>TKB Dev AI &amp; Coding Cheat Sheet</h1>
+        <p class="hero-lead">Keep this sheet beside your keyboard or print it (Ctrl+P / Cmd+P). Clean light print formatting is built directly into <code>course.css</code>.</p>
+        <div class="hero-actions no-print">
+          <span class="btn btn-primary">Print / Save as PDF: press Ctrl+P (Cmd+P on Mac)</span>
+          <a class="btn btn-ghost" href="index.html">Back to Course Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sheet-grid">
+          <article class="lesson-card">
+            <h3>1. Which Free Tool Do I Open?</h3>
+            <ul>
+              <li><strong>Daily helper &amp; event routines:</strong> Grok Bot (<code>x.ai/bot/marketplace</code>)</li>
+              <li><strong>Unified AI code editor:</strong> Grok Build or Google Antigravity</li>
+              <li><strong>Study your own PDFs/Docs:</strong> NotebookLM / Gemini Notebooks</li>
+              <li><strong>Repeatable workflow recipe:</strong> Gemini Skills or Gems</li>
+              <li><strong>Multiple coding agents in one app:</strong> T3 Code (open source)</li>
+              <li><strong>Offline private AI on your PC:</strong> <code>llama.cpp</code> + Qwen 4 35B-A3B</li>
+              <li><strong>Consistent images &amp; thumbnails:</strong> Nano Banana 3 (master reference sheet first)</li>
+            </ul>
+          </article>
+
+          <article class="lesson-card">
+            <h3>2. The 4-Part Beginner Prompt Formula</h3>
+            <pre><code>Role: Plain-English [helper role]
+Goal: [exact small output you want]
+Format: [numbered steps / table / 1 file]
+Stop Rule: Ask before sending, deleting,
+           or editing other files.</code></pre>
+            <p>Always ask for a <strong>design system first</strong> before generating multiple UI screens, and read every <strong>diff</strong> before clicking Accept.</p>
+          </article>
+
+          <article class="lesson-card">
+            <h3>3. Local AI Quick Command (llama.cpp)</h3>
+            <pre><code>llama-server ^
+  -m C:\Models\Qwen4-35B-A3B-IQ4_XS.gguf ^
+  --host 127.0.0.1 --port 8080 ^
+  -ngl 99 --n-cpu-moe 22 ^
+  -ot per_layer_token_embd=CPU ^
+  -ctk q8_0 -ctv q8_0 -fa on -np 1</code></pre>
+            <p>Lower <code>--n-cpu-moe</code> until VRAM is nearly full. Keep <code>--host 127.0.0.1</code> and <code>-np 1</code>.</p>
+          </article>
+
+          <article class="lesson-card">
+            <h3>4. Safe AI Workspace (PARA + Inbox)</h3>
+            <pre><code>C:\AI_Workspace\
+  00_inbox\       (drop new files here)
+  01_reference\   (FILE_RULES.md)
+  02_projects\    (active work)
+  03_areas\       (ongoing life/work)
+  04_resources\   (guides &amp; templates)
+  05_archives\    (completed items)</code></pre>
+            <p>Never point an agent at <code>C:\Users</code>. Keep email triage on <strong>drafts-only</strong> approval.</p>
+          </article>
+
+          <article class="lesson-card">
+            <h3>5. YouTube Shorts Quick Specs</h3>
+            <ul>
+              <li><strong>Order:</strong> Voiceover-first &rarr; sync visuals to timestamps</li>
+              <li><strong>Hook:</strong> First 1–3 seconds (visual + verbal)</li>
+              <li><strong>Pacing:</strong> 23–27s target with clean loop ending</li>
+              <li><strong>Captions:</strong> 55–62% frame height (clear of bottom UI)</li>
+              <li><strong>Audio:</strong> -14 LUFS integrated loudness</li>
+            </ul>
+          </article>
+
+          <article class="lesson-card">
+            <h3>6. Five Non-Negotiable Safety Habits</h3>
+            <ol>
+              <li>Zero paid API keys needed—start on free/local tiers.</li>
+              <li>Check Privacy/Telemetry settings once after installing any app.</li>
+              <li>Back up bot memories in a plain-text file (never store passwords).</li>
+              <li>Bind local AI servers to <code>127.0.0.1</code> only.</li>
+              <li>Make a Git commit or folder copy before big AI edits.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
+      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

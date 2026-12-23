@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 5: Local AI, Qwen 4 &amp; Windows Setup — TKB Dev Free AI &amp; Coding Course</title>
+  <meta name="description" content="Clean up Windows for free with WinUtil &amp; PowerToys, understand VRAM/RAM/quants, install llama.cpp, and run Qwen 4 35B-A3B smoothly on consumer GPUs.">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/course/module-5.html">
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
+        <span class="brand-monogram" aria-hidden="true">TKB</span>
+        <span>TKB Dev</span>
+        <span class="brand-tag">Free Course</span>
+      </a>
+      <nav aria-label="Course navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Course Home</a></li>
+          <li><a href="module-1.html" aria-current="page">Modules</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="cheatsheet.html">Cheat Sheet</a></li>
+          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Module 5 of 6 · 60 min · 29 Curated Sources</p>
+        <h1>Module 5 — Run AI on Your Own PC: Local AI, Qwen 4 and Windows Setup</h1>
+        <p class="hero-lead">Why run AI locally, what hardware matters (VRAM, RAM, storage), installing llama.cpp, choosing models and quants, Qwen 4 35B-A3B settings for smaller GPUs, and free Windows clean-up tools.</p>
+        <div class="callout">
+          <strong>Module Lab Goal:</strong> Tidy your PC with a free tool, install llama.cpp, run one small local model, and write down its speed in tokens per second.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container course-layout">
+        <aside class="toc-sidebar" aria-label="Module contents">
+          <h2>In This Module</h2>
+          <ul class="toc-list">
+          <li><a href="#lesson-5-1">Lesson 5.1: Why Run AI Locally &amp; What Hardware Actually Matters</a></li>
+          <li><a href="#lesson-5-2">Lesson 5.2: Free Windows Cleanup &amp; Dev Utilities (WinUtil + PowerToys)</a></li>
+          <li><a href="#lesson-5-3">Lesson 5.3: Running Qwen 4 35B-A3B with llama.cpp (and Strata)</a></li>
+          <li><a href="#module-quiz">Self-Check Quiz</a></li>
+          <li><a href="#module-sources">Source Videos</a></li>
+          </ul>
+        </aside>
+
+        <div class="lesson-stack">
+      <article class="lesson-card" id="lesson-5-1">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 5.1</span>
+          <h2>Why Run AI Locally &amp; What Hardware Actually Matters</h2>
+          <p class="lesson-goal">By the end you can check your PC&#x27;s GPU VRAM and system RAM and explain what a &#x27;quant&#x27; and &#x27;MoE&#x27; model are.</p>
+        </div>
+
+        <p>Running AI locally means the model lives on your own hard drive and runs on your own graphics card (GPU) and memory (RAM). It works completely offline, costs $0 per message, and keeps private notes on your machine.</p>
+        <p>Three numbers decide how fast local AI feels: <strong>VRAM</strong> (your graphics card's fast memory—most important), <strong>System RAM</strong> (your PC's main memory, used when a model is bigger than VRAM), and <strong>SSD speed</strong> (how fast the model loads). Modern <strong>Mixture-of-Experts (MoE)</strong> models like <strong>Qwen 4 35B-A3B</strong> have 35 billion total parameters, yet only activate 3 billion per word—making them surprisingly fast even on 6–12 GB home GPUs.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>VRAM</strong>High-speed memory built directly onto your graphics card (GPU); fitting layers here makes AI fast.</div>
+          <div class="term-chip"><strong>Quantization (Quant)</strong>Compressing a model&#x27;s weights (e.g., 4-bit IQ4_XS or 2-bit IQ2_XS) so it fits in smaller VRAM.</div>
+          <div class="term-chip"><strong>MoE (Mixture of Experts)</strong>An AI design that stores many specialist sub-networks (&#x27;experts&#x27;) but only activates a small slice per word.</div>
+          <div class="term-chip"><strong>Tokens per Second (tok/s)</strong>How fast an AI writes words—roughly 15+ tok/s feels like comfortable reading speed.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>On Windows, press <code>Ctrl + Shift + Esc</code> to open Task Manager, then click the <strong>Performance</strong> tab.</li>
+          <li>Write down two numbers: your <strong>Memory (RAM)</strong> total (e.g., 16 GB or 32 GB) and your <strong>GPU Dedicated Memory (VRAM)</strong> (e.g., 6 GB, 8 GB, or 12 GB).</li>
+          <li>Check your free SSD space (aim for at least 25–40 GB free before downloading larger GGUF model files).</li>
+          <li>Expected result: you know your exact VRAM tier so you only download models your PC can actually run smoothly.</li>
+        </ol>
+
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Downloading a huge 41 GB BF16 file when a smaller 4-bit GGUF + Q8_0 table fits your hardware and runs multiples faster.</li>
+          <li>Setting a giant 128K context window on an 8 GB card without realizing context cache eats VRAM needed for model weights.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> 100% offline on your own hardware. Zero accounts, zero cloud fees.
+        </div>
+      </article>
+      <article class="lesson-card" id="lesson-5-2">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 5.2</span>
+          <h2>Free Windows Cleanup &amp; Dev Utilities (WinUtil + PowerToys)</h2>
+          <p class="lesson-goal">By the end you can tidy Windows safely with free open-source tools and speed up daily window management.</p>
+        </div>
+
+        <p>Before loading local AI models that need every gigabyte of RAM and VRAM, clear out background bloat. Creators in the 2026 corpus rely on two free, trusted Windows utilities: <strong>Chris Titus Tech's WinUtil</strong> (for safe debloating, trimming telemetry, and installing/updating apps via <code>winget</code>) and <strong>Microsoft PowerToys</strong>.</p>
+        <p>Inside PowerToys, <strong>FancyZones</strong> snaps your terminal, browser, and coding app into clean custom layouts, and <strong>Command Palette / PowerToys Run</strong> (<code>Win + Alt + Space</code>) launches apps and files in two keystrokes. If you manage elevated windows, run PowerToys as Administrator.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>WinGet</strong>Microsoft&#x27;s built-in free Windows command-line package manager for installing and updating apps cleanly.</div>
+          <div class="term-chip"><strong>WinUtil</strong>Chris Titus Tech&#x27;s open-source Windows utility script for safe debloating and WinGet app management.</div>
+          <div class="term-chip"><strong>PowerToys</strong>Microsoft&#x27;s free official pack of Windows power-user utilities including FancyZones and Command Palette.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Open Windows Terminal (or PowerShell) and check that <code>winget</code> works with the first command below.</li>
+          <li>Install Microsoft PowerToys cleanly using <code>winget</code>.</li>
+          <li>Open PowerToys, enable <strong>FancyZones</strong>, and pick a 2-column layout (editor on the left, browser/terminal on the right).</li>
+          <li>Expected result: PowerToys installs with zero ads or installers, and dragging a window while holding <code>Shift</code> snaps it cleanly.</li>
+        </ol>
+        <h3>Copyable Windows Free Utility Commands (PowerShell)</h3>
+        <pre><code># 1. Verify Microsoft WinGet is ready
+winget --version
+
+# 2. Install Microsoft PowerToys (free official utility pack)
+winget install --id Microsoft.PowerToys --source winget
+
+# 3. Optional: check running startup apps in Task Manager -&gt; Startup apps</code></pre>
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Running random &#x27;PC booster&#x27; downloads from ad links instead of official WinGet, PowerToys, or open-source WinUtil.</li>
+          <li>Disabling Windows Defender or essential system updates while debloating—keep security protections on.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> 100% free Windows built-in and Microsoft/open-source utilities.
+        </div>
+      </article>
+      <article class="lesson-card" id="lesson-5-3">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 5.3</span>
+          <h2>Running Qwen 4 35B-A3B with llama.cpp (and Strata)</h2>
+          <p class="lesson-goal">By the end you can launch a local model with llama.cpp, test it in your browser, and record your own tokens-per-second speed.</p>
+        </div>
+
+        <p>The 2026 local AI community converges on <strong><code>llama.cpp</code></strong> (and its built-in web UI <code>llama-server</code>) as the rock-solid free baseline—often running Qwen 4 35B-A3B substantially faster than default Ollama settings. Specialized engines like <strong>Strata</strong> can push speeds even higher on 6–16 GB NVIDIA RTX 20/30/40 cards when configured with Unsloth GGUF quants and MTP drafting.</p>
+        <p><strong>Important benchmark note:</strong> Speeds reported by creators are examples from their own machines, not guarantees. For example, creators reported ~40 tok/s at 32K context on an RTX 2070 Super (8 GB VRAM + 32 GB RAM) with experts in RAM behind a GPU cache, ~45–50 tok/s on 4–12 GB cards in <code>llama.cpp</code>, and 95–126 tok/s in tuned Strata/N-gram setups. Always measure your own machine's real output!</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>llama.cpp / llama-server</strong>Free open-source C++ engine that runs GGUF models locally and serves a clean browser chat at 127.0.0.1.</div>
+          <div class="term-chip"><strong>GGUF</strong>The standard single-file format used by llama.cpp for quantized local AI models.</div>
+          <div class="term-chip"><strong>KV Cache</strong>Temporary memory that holds the conversation context; setting it to 8-bit (-ctk q8_0 -ctv q8_0) saves VRAM.</div>
+          <div class="term-chip"><strong>N-gram Table</strong>An optional helper table (download Q8_0, not giant BF16) that speeds up Qwen 4 token prediction.</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Key llama.cpp Flag</th><th>What It Does in Plain English</th></tr></thead>
+            <tbody>
+              <tr><td>-ngl 99</td><td>Put all standard transformer layers on the GPU first</td></tr>
+              <tr><td>--n-cpu-moe 22</td><td>Move MoE expert layers to system RAM (lower this number until VRAM is nearly full)</td></tr>
+              <tr><td>-ot per_layer_token_embd=CPU</td><td>Keep token embedding tables on CPU to save precious GPU VRAM</td></tr>
+              <tr><td>-ctk q8_0 -ctv q8_0 -fa on</td><td>Enable 8-bit KV cache + Flash Attention to fit longer context cleanly</td></tr>
+              <tr><td>-np 1</td><td>Use 1 parallel slot so all VRAM goes to your active chat instead of splitting</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Install <code>llama.cpp</code> from its official GitHub Releases page (pick the CUDA build for NVIDIA GPUs or Vulkan/CPU build otherwise) or via <code>winget install ggml.llamacpp</code> (if that package ID is not found, search <code>winget search llama.cpp</code> for the current one).</li>
+          <li>Download a beginner-friendly GGUF file that fits your VRAM tier (for 8 GB VRAM + 24–32 GB RAM, creators recommend Unsloth <code>IQ4_XS</code> or <code>UD-IQ2_XS</code> for Qwen 4 35B-A3B, or a smaller 7B–8B GGUF if you have 16 GB total RAM).</li>
+          <li>Run the verified <code>llama-server</code> command below, open <code>http://127.0.0.1:8080</code> in your browser, send one test prompt, and write down the <strong>tokens/sec</strong> shown at the bottom of the reply.</li>
+          <li>Expected result: your local AI replies offline in your browser and prints its exact generation speed (tok/s).</li>
+        </ol>
+        <h3>Verified llama.cpp Command Pattern (Adjust --n-cpu-moe to Your VRAM)</h3>
+        <pre><code>llama-server ^
+  -m C:\Models\Qwen4-35B-A3B-IQ4_XS.gguf ^
+  --host 127.0.0.1 --port 8080 ^
+  -ngl 99 --n-cpu-moe 22 ^
+  -ot per_layer_token_embd=CPU ^
+  -ctk q8_0 -ctv q8_0 -fa on -np 1 -c 16384</code></pre>
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Setting MTP draft depth too high (e.g., 4)—creators found draft depth 1–2 is faster than 4.</li>
+          <li>Binding llama-server to 0.0.0.0 instead of 127.0.0.1—keep it on 127.0.0.1 so only your PC can access it.</li>
+          <li>Comparing your PC&#x27;s speed to someone else&#x27;s without checking whether they measured prompt reading (prefill) vs. word generation (decode).</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> 100% free open-source llama.cpp + local GGUF weights. Zero cloud API costs.
+        </div>
+      </article>
+
+          <section id="module-quiz">
+        <div class="quiz-box">
+          <h3>Quick Self-Check Quiz</h3>
+          <ol>
+          <li>Why can Qwen 4 35B-A3B run on an 8 GB home GPU?</li>
+          <li>What does -np 1 do in llama-server?</li>
+          <li>Why should you keep llama-server bound to 127.0.0.1?</li>
+          </ol>
+          <details>
+            <summary>Show Answers</summary>
+            <ol>
+          <li><strong>Q1:</strong> It is a Mixture-of-Experts (MoE) model that only activates 3 billion parameters per token, and extra experts can sit in system RAM.</li>
+          <li><strong>Q2:</strong> It reserves all VRAM for 1 active slot instead of splitting memory across multiple unused parallel slots.</li>
+          <li><strong>Q3:</strong> It restricts access to your own computer only, keeping your local AI private on shared networks.</li>
+            </ol>
+          </details>
+        </div>
+          </section>
+
+          <section class="lesson-card" id="module-sources">
+            <h3>Sources Behind Module 5</h3>
+            <p>Synthesized exclusively from TKB Dev's curated 2026 research playlists (uploaded in 2026, 5,000+ views).</p>
+        <details>
+          <summary>Module Source Videos (29 curated 2026 references)</summary>
+          <ol class="source-list">
+          <li><a href="https://www.youtube.com/watch?v=QKdKcFjjZhE" target="_blank" rel="noopener noreferrer">Local AI Explained | Hardware, Setup and Models</a> — Syntax (516,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=a7RcDUx4CsM" target="_blank" rel="noopener noreferrer">The New Best Coding Model for Home Computers (Qwen 4 35B-A3B)</a> — SchizoDev (28,900)</li>
+          <li><a href="https://www.youtube.com/watch?v=mn7CD0JjVpw" target="_blank" rel="noopener noreferrer">Best Local AI Models For Every VRAM Tier</a> — Kai (95,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=3J3ExNrq1cg" target="_blank" rel="noopener noreferrer">How to Get the Most Tokens Per Second on Qwen 4-35B!</a> — Kai (95,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=mtk8p8czzDU" target="_blank" rel="noopener noreferrer">Best Local AI Models For Your Every GPU 2026</a> — Kai (95,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=ydFikMBJG1g" target="_blank" rel="noopener noreferrer">STOP. You&#x27;re Installing Local AI Right Now (Llama.cpp)</a> — SchizoDev (28,900)</li>
+          <li><a href="https://www.youtube.com/watch?v=L9QZ97y9Exg" target="_blank" rel="noopener noreferrer">Your local LLM is 10x slower than it should be</a> — Alex Ziskind (593,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=BhhEhfJ4ao0" target="_blank" rel="noopener noreferrer">Run 400B+ LLM Models on Your 4GB Laptop AirLLM</a> — Kai (95,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=PfL1_K4_rp0" target="_blank" rel="noopener noreferrer">Qwen 4 + Hermes Agent 1.0 is INSANE (Why I Dropped Claude Code)</a> — Kai (95,500)</li>
+          <li><a href="https://www.youtube.com/watch?v=gujivR454ko" target="_blank" rel="noopener noreferrer">I ran Qwen 4 35B at 123 tok/s on 8GB VRAM</a> — Red Stapler (181,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=_Wep0VVzBGU" target="_blank" rel="noopener noreferrer">How I Make Windows 11 ACTUALLY Usable (Debloat + Remove AI)</a> — Salem Techsperts (2,870,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=776LNK9a3-s" target="_blank" rel="noopener noreferrer">Make your PC faster without spending a DIME!</a> — JayzTwoCents (4,360,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=YorPKoy6Ry8" target="_blank" rel="noopener noreferrer">How To Check If Your PC Is Hacked (Like A Pro)</a> — The Hacker Academy (250,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=wr21kD2eSxg" target="_blank" rel="noopener noreferrer">Debloating my Windows 11 in a few clicks (and it’s free?!?!)</a> — Datastream (70,300)</li>
+          <li><a href="https://www.youtube.com/watch?v=JBQ23nLUovU" target="_blank" rel="noopener noreferrer">Cool Free PowerToys Tools to Use Every Day in Windows (2026)</a> — Brett In Tech (1,420,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=K6OEKD8Z1-g" target="_blank" rel="noopener noreferrer">Less Bugs, Better Windows Utility</a> — Chris Titus Tech (785,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=O0GKHdyq9Ho" target="_blank" rel="noopener noreferrer">6GB GPU. Qwen 4 35B. 70 Tok/s. How?</a> — Red Stapler (181,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=YOKiEg61svk" target="_blank" rel="noopener noreferrer">Stop Looking for Qwen 4 35B Quants: I Just Found the Best One</a> — RepoChad (23,800)</li>
+          <li><a href="https://www.youtube.com/watch?v=B7PYUpaOjJs" target="_blank" rel="noopener noreferrer">Every Way to Make Qwen 4 35B A3B Faster (8GB to 32GB GPUs + Mac)</a> — RepoChad (23,800)</li>
+          <li><a href="https://www.youtube.com/watch?v=T04foWtVWus" target="_blank" rel="noopener noreferrer">NVIDIA Just Released Its Own Qwen 4 35B. Time to Switch?</a> — RepoChad (23,800)</li>
+          <li><a href="https://www.youtube.com/watch?v=eopp-C9NP78" target="_blank" rel="noopener noreferrer">14 Ways to Run Qwen 4 35B: I Found the Best One for You</a> — RepoChad (23,800)</li>
+          <li><a href="https://www.youtube.com/watch?v=3P1VIw47tgQ" target="_blank" rel="noopener noreferrer">What It Actually Costs to Run Qwen 4 Locally?</a> — Kai (95,600)</li>
+          <li><a href="https://www.youtube.com/watch?v=_M9F_k_kwkU" target="_blank" rel="noopener noreferrer">Qwen4 in Just 4GB VRAM? Surprisingly Fast!</a> — NetworkCoder (19,700)</li>
+          <li><a href="https://www.youtube.com/watch?v=E-34SEkZszY" target="_blank" rel="noopener noreferrer">Qwen 4 35B Just Got 2.6x Faster on Same Hardware</a> — RepoChad (23,800)</li>
+          <li><a href="https://www.youtube.com/watch?v=PC_UQadwuCU" target="_blank" rel="noopener noreferrer">Qwen4 35B ISTA DASLab GSQ RCO - 16GB Local LLM setup</a> — Luke&#x27;s Dev Lab (21,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=E7GfCUdyiEY" target="_blank" rel="noopener noreferrer">How to Set Up Qwen 4 on Your Mac or PC (Fastest Settings)</a> — Alex Grankin (10,400)</li>
+          <li><a href="https://www.youtube.com/watch?v=hHgydmiZf4M" target="_blank" rel="noopener noreferrer">Best Settings to Make Qwen 4 35B A3B Faster (8GB to 24GB GPUs + Mac)</a> — Code Bear (70,200)</li>
+          <li><a href="https://www.youtube.com/watch?v=PN_tuf9zzuA" target="_blank" rel="noopener noreferrer">Don&#x27;t Buy a New GPU - Run Qwen 4 Like This</a> — NetworkCoder (19,700)</li>
+          <li><a href="https://www.youtube.com/watch?v=QtbA58N455g" target="_blank" rel="noopener noreferrer">Qwen4 on RTX 3060 - 12GB (and 6GB) - Shockingly Fast!</a> — NetworkCoder (19,700)</li>
+          </ol>
+        </details>
+          </section>
+
+          <nav class="pager" aria-label="Module pagination">
+            <a class="btn btn-ghost" href="module-4.html">&larr; Module 4</a>
+            <a class="btn btn-ghost" href="glossary.html">Glossary</a>
+            <a class="btn btn-primary" href="module-6.html">Next: Module 6 &rarr;</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
+      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

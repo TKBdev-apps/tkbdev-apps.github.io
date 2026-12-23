@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 1: What AI &amp; AI Agents Are — TKB Dev Free AI &amp; Coding Course</title>
+  <meta name="description" content="Plain-English foundations: chatbots vs. AI agents, how multi-step workflows work, and which free TKB Dev tool to open for chat, code, images, or offline PC work.">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/course/module-1.html">
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
+        <span class="brand-monogram" aria-hidden="true">TKB</span>
+        <span>TKB Dev</span>
+        <span class="brand-tag">Free Course</span>
+      </a>
+      <nav aria-label="Course navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Course Home</a></li>
+          <li><a href="module-1.html" aria-current="page">Modules</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="cheatsheet.html">Cheat Sheet</a></li>
+          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Module 1 of 6 · 30 min · 8 Curated Sources</p>
+        <h1>Module 1 — Start Here: What AI and AI Agents Are</h1>
+        <p class="hero-lead">Plain-English basics: what an AI assistant is, what an &quot;agent&quot; is (an AI that can plan and do multi-step work), and how the free TKB Dev stack fits together: Grok Bot, Grok Build, Gemini, Antigravity, Nano Banana and local Qwen 4.</p>
+        <div class="callout">
+          <strong>Module Lab Goal:</strong> Explain in your own words what an AI agent is, and name which free tool you would open for chat, for coding, for images and for running AI offline.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container course-layout">
+        <aside class="toc-sidebar" aria-label="Module contents">
+          <h2>In This Module</h2>
+          <ul class="toc-list">
+          <li><a href="#lesson-1-1">Lesson 1.1: Chatbots vs. AI Agents in Plain English</a></li>
+          <li><a href="#lesson-1-2">Lesson 1.2: Your Free Zero-API TKB Dev Stack Map</a></li>
+          <li><a href="#module-quiz">Self-Check Quiz</a></li>
+          <li><a href="#module-sources">Source Videos</a></li>
+          </ul>
+        </aside>
+
+        <div class="lesson-stack">
+      <article class="lesson-card" id="lesson-1-1">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 1.1</span>
+          <h2>Chatbots vs. AI Agents in Plain English</h2>
+          <p class="lesson-goal">By the end you can explain the difference between a normal AI chat and an AI agent in one plain sentence.</p>
+        </div>
+
+        <p>An AI assistant (like a basic chatbot) waits for your question, writes one reply, and stops. An AI agent goes further: you give it a clear goal, and it can plan steps, use tools (like reading files or checking code), and verify its own result before handing it back to you.</p>
+        <p>In 2026, productive teams stopped treating AI like a single magic search box. Instead, they split work into focused roles—one agent plans or drafts, another reviews and checks for mistakes—so each step stays clear and easy for a human to approve.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>Model</strong>The trained AI brain that reads your text and predicts helpful replies or code.</div>
+          <div class="term-chip"><strong>Prompt</strong>The plain-English instruction you type to tell the AI what job you want done.</div>
+          <div class="term-chip"><strong>AI Agent</strong>An AI that can break a goal into steps, use approved tools, and check its work.</div>
+          <div class="term-chip"><strong>Context Window</strong>The AI&#x27;s short-term working memory—everything it can read at once during a chat.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Open any free AI chat (such as Gemini or Grok Bot) in your browser.</li>
+          <li>First, ask a simple one-step question: <code>Explain what a folder is on a computer in two sentences.</code></li>
+          <li>Next, give an agent-style goal with a role and output format using the prompt below.</li>
+          <li>Check what happened: notice how giving a role, a clear goal, and a checklist produces structured, reusable output instead of a wall of text.</li>
+        </ol>
+        <h3>Copyable Starter Prompt (Role + Goal + Stop Rule)</h3>
+        <pre><code>You are my plain-English planning helper.
+Goal: Plan a 3-step weekend checklist to organize my Downloads folder.
+Rules:
+1. Use short numbered steps.
+2. Explain any technical word in one sentence.
+3. Ask me 2 quick questions before writing the final checklist.</code></pre>
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Asking one giant vague prompt (&#x27;build me an entire business&#x27;) instead of a small, testable first step.</li>
+          <li>Letting an agent change or delete files without a stop-and-ask rule.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> Uses free web access to Gemini or Grok Bot. Zero paid API keys required.
+        </div>
+      </article>
+      <article class="lesson-card" id="lesson-1-2">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 1.2</span>
+          <h2>Your Free Zero-API TKB Dev Stack Map</h2>
+          <p class="lesson-goal">By the end you can pick the exact right free tool for chat, coding, images, or offline PC work in under 10 seconds.</p>
+        </div>
+
+        <p>Beginners often waste hours trying to force one app to do everything—or thinking they must enter a credit card for paid API keys. You do not need any paid API key to learn AI or build real projects.</p>
+        <p>The TKB Dev stack uses six free or local-first tools, each chosen for what it does best. You will also hear about open 'Agent Skills'—reusable plain-text instruction packs that work across modern tools like Grok Bot, Gemini, and coding harnesses so you never have to re-type the same rules.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>API Key</strong>A paid developer password used to bill per-word usage—this entire course avoids paid API keys.</div>
+          <div class="term-chip"><strong>Agent Skill</strong>A saved recipe card of rules and steps you can reuse across tasks without re-pasting prompts.</div>
+          <div class="term-chip"><strong>Open Source</strong>Software whose source code is public and free to inspect, run, and improve.</div>
+          <div class="term-chip"><strong>Local AI</strong>An AI model running directly on your own computer&#x27;s hardware with zero internet required.</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Job You Want Done</th><th>Free Tool to Open</th><th>Where You Learn It</th></tr></thead>
+            <tbody>
+              <tr><td>Daily assistant, routines, &amp; quick coding loop</td><td>Grok Bot + Grok Build</td><td>Module 2</td></tr>
+              <tr><td>Researching your own docs, Workspace, &amp; parallel agents</td><td>Gemini, NotebookLM &amp; Antigravity</td><td>Module 3</td></tr>
+              <tr><td>Managing multiple coding agents in one desktop window</td><td>T3 Code (open source)</td><td>Module 4</td></tr>
+              <tr><td>Private offline AI on your own PC &amp; Windows cleanup</td><td>llama.cpp + Qwen 4 + WinUtil</td><td>Module 5</td></tr>
+              <tr><td>Images, 3D Shorts, YouTube growth, &amp; file/inbox ops</td><td>Nano Banana 3 + PARA system</td><td>Module 6</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Create a plain text file on your desktop called <code>my-ai-stack.txt</code>.</li>
+          <li>Write down four headings: <code>Chat</code>, <code>Coding</code>, <code>Images</code>, and <code>Offline PC</code>.</li>
+          <li>Under each heading, write the free tool from the table above and one real task from your own life you want to try.</li>
+          <li>Expected result: you now have a 4-line personal map so you never stare at a blank screen wondering which app to open.</li>
+        </ol>
+
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Signing up for paid developer API billing before mastering the free web and local apps.</li>
+          <li>Mixing five unrelated projects into a single long chat until the AI forgets your original instructions.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> 100% free accounts and local open-source tools. No credit card or API key needed.
+        </div>
+      </article>
+
+          <section id="module-quiz">
+        <div class="quiz-box">
+          <h3>Quick Self-Check Quiz</h3>
+          <ol>
+          <li>What is the main difference between a basic chatbot and an AI agent?</li>
+          <li>Do you need a paid API key to complete this course?</li>
+          <li>Which free tool in the TKB Dev stack is designed for running AI privately offline on your own computer?</li>
+          </ol>
+          <details>
+            <summary>Show Answers</summary>
+            <ol>
+          <li><strong>Q1:</strong> A chatbot writes one reply and stops; an AI agent can plan multiple steps, use approved tools, and check its own result.</li>
+          <li><strong>Q2:</strong> No. Every module uses free web plans or free local software on your own PC.</li>
+          <li><strong>Q3:</strong> Local Qwen 4 running through llama.cpp (covered in Module 5).</li>
+            </ol>
+          </details>
+        </div>
+          </section>
+
+          <section class="lesson-card" id="module-sources">
+            <h3>Sources Behind Module 1</h3>
+            <p>Synthesized exclusively from TKB Dev's curated 2026 research playlists (uploaded in 2026, 5,000+ views).</p>
+        <details>
+          <summary>Module Source Videos (8 curated 2026 references)</summary>
+          <ol class="source-list">
+          <li><a href="https://www.youtube.com/watch?v=TL8V41Ea6oM" target="_blank" rel="noopener noreferrer">4 AI Agents To Automate 99% Of Your Life</a> — Sandeep Swadia (1,800,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=fLUtUkqYHnQ" target="_blank" rel="noopener noreferrer">Everything I Learned Training Frontier Small Models — Maxime Labonne, Liquid AI</a> — AI Engineer (1,110,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=1RTq_EWv2Yo" target="_blank" rel="noopener noreferrer">You NEED to try these 6 Open-Source Projects NOW</a> — Matthew Berman (656,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=_vLi76x43b0" target="_blank" rel="noopener noreferrer">Top 7 AI Agent Tools That Actually Work</a> — Futurepedia (779,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=2esNdX4-djY" target="_blank" rel="noopener noreferrer">AI Trends 2027: What&#x27;s Next for AI Agents &amp; Agentic AI?</a> — IBM Technology (1,880,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=nWHyXioJVzQ" target="_blank" rel="noopener noreferrer">AI News: One of the Wildest Weeks of the Year</a> — Matthew Berman (656,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=AbpyqAfxZ8c" target="_blank" rel="noopener noreferrer">I Built an Agentic Software Factory with Codex and Claude Code</a> — Owain Lewis - 100x  (22,600)</li>
+          <li><a href="https://www.youtube.com/watch?v=m5mKgHoLmFE" target="_blank" rel="noopener noreferrer">This Changed How I Use Codex Forever</a> — Web Dev Cody (269,000)</li>
+          </ol>
+        </details>
+          </section>
+
+          <nav class="pager" aria-label="Module pagination">
+            <a class="btn btn-ghost" href="index.html">&larr; Course Home</a>
+            <a class="btn btn-ghost" href="glossary.html">Glossary</a>
+            <a class="btn btn-primary" href="module-2.html">Next: Module 2 &rarr;</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
+      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

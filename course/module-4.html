@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 4: AI Coding Helpers &amp; T3 Code — TKB Dev Free AI &amp; Coding Course</title>
+  <meta name="description" content="Understand open-source coding harnesses like T3 Code, Orca, and Herdr, run existing tools without paid APIs, check telemetry/privacy, and review diffs safely.">
+  <meta name="theme-color" content="#0B0E13">
+  <link rel="canonical" href="https://tkbdev.com/course/module-4.html">
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="TKB Dev Course Home">
+        <span class="brand-monogram" aria-hidden="true">TKB</span>
+        <span>TKB Dev</span>
+        <span class="brand-tag">Free Course</span>
+      </a>
+      <nav aria-label="Course navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Course Home</a></li>
+          <li><a href="module-1.html" aria-current="page">Modules</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="cheatsheet.html">Cheat Sheet</a></li>
+          <li><a href="https://tkbdev.com/">TKB Dev</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Module 4 of 6 · 40 min · 17 Curated Sources</p>
+        <h1>Module 4 — AI Coding Helpers and T3 Code</h1>
+        <p class="hero-lead">What T3 Code and similar community AI coding apps do, how they compare, what to watch for (including privacy), and a first local agentic coding workflow.</p>
+        <div class="callout">
+          <strong>Module Lab Goal:</strong> Install or open one AI coding helper, point it at a practice folder, and ask it to explain and then edit one small file, checking the diff before accepting.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container course-layout">
+        <aside class="toc-sidebar" aria-label="Module contents">
+          <h2>In This Module</h2>
+          <ul class="toc-list">
+          <li><a href="#lesson-4-1">Lesson 4.1: What an AI Coding Harness Does (T3 Code, Orca &amp; Herdr)</a></li>
+          <li><a href="#lesson-4-2">Lesson 4.2: Privacy, Telemetry &amp; Smart Beginner Guardrails</a></li>
+          <li><a href="#module-quiz">Self-Check Quiz</a></li>
+          <li><a href="#module-sources">Source Videos</a></li>
+          </ul>
+        </aside>
+
+        <div class="lesson-stack">
+      <article class="lesson-card" id="lesson-4-1">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 4.1</span>
+          <h2>What an AI Coding Harness Does (T3 Code, Orca &amp; Herdr)</h2>
+          <p class="lesson-goal">By the end you can explain what an open-source coding harness like T3 Code does and how it differs from a traditional code editor.</p>
+        </div>
+
+        <p>Traditional code editors (like VS Code) were built for typing every line by hand. A new wave of open-source desktop apps—led by <strong>T3 Code</strong>, <strong>Orca</strong>, and <strong>Herdr</strong>—flips the layout: agent conversations sit front and center, while files, commits, and side-by-side diffs sit beside them.</p>
+        <p>Because T3 Code acts as a 'harness for coding harnesses,' it lets you connect coding assistants you already have access to (like Gemini, Codex, Grok, or Claude Code) inside one clean control surface—without buying separate API keys. You can view per-turn diffs, reference earlier threads with <code>@</code>, and even continue sessions from a companion mobile app.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>Coding Harness</strong>A desktop or terminal control panel that wraps one or more AI coding agents with file views, diffs, and git tools.</div>
+          <div class="term-chip"><strong>MCP (Model Context Protocol)</strong>A standard plug-in cable that lets AI coding apps safely talk to external tools or local services.</div>
+          <div class="term-chip"><strong>Git Commit</strong>A saved snapshot of your project folder with a short note so you can always roll back mistakes.</div>
+          <div class="term-chip"><strong>Tauri</strong>A lightweight desktop app framework (Rust backend) that uses far less RAM than heavy Electron browser apps.</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Tool</th><th>Key Strength (from 2026 reviews)</th><th>Watch-Out</th></tr></thead>
+            <tbody>
+              <tr><td>T3 Code</td><td>Open source, multi-agent control panel, built-in MCP server, remote &amp; mobile handoff</td><td>Check privacy/telemetry settings; fast-moving UI</td></tr>
+              <tr><td>Orca / Herdr</td><td>Similar multi-agent subscription wrapping with extra UI customization options</td><td>Different layouts; pick whichever diff viewer feels clearest to you</td></tr>
+              <tr><td>Antigravity / Grok Build</td><td>All-in-one editor + agent workflow with built-in preview/browser</td><td>Best when you want one tight single-ecosystem loop</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Open one AI coding helper you installed (T3 Code, Grok Build, or Antigravity) and point it at a small practice folder.</li>
+          <li>Initialize git in the practice folder (or make a copy of the folder first) so you have a safe backup.</li>
+          <li>Ask the agent to explain one file, then ask for a single small edit and inspect the diff line by line before accepting.</li>
+          <li>Expected result: you see exact red/green line changes in the diff view and confirm the file works before saving a commit.</li>
+        </ol>
+        <h3>Copyable Safe-Edit Diff Prompt (Works in Any Coding Harness)</h3>
+        <pre><code>1. Read app.py and summarize what it does in 3 bullet points.
+2. Add a --help description without changing any existing logic.
+3. Show the diff and wait for my approval before touching any other file.</code></pre>
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Running an AI coding harness on your main Documents folder instead of a dedicated practice project folder.</li>
+          <li>Exposing a local web-server mode on a shared Wi-Fi network without a password—keep local dev tools bound to localhost (127.0.0.1).</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> T3 Code and similar open-source harnesses wrap tools you already have without requiring paid API keys.
+        </div>
+      </article>
+      <article class="lesson-card" id="lesson-4-2">
+        <div class="lesson-header">
+          <span class="lesson-num">Lesson 4.2</span>
+          <h2>Privacy, Telemetry &amp; Smart Beginner Guardrails</h2>
+          <p class="lesson-goal">By the end you know how to check telemetry settings in any new coding app and protect your local files.</p>
+        </div>
+
+        <p>In late 2026, community audits of T3 Code sparked a healthy reminder for every developer: always check default-on analytics settings in new apps. Independent packet inspection found no emails, prompts, or file contents were sent, and maintainers shipped privacy fixes in stable release <code>0.112</code>—but the lesson applies to every tool you install.</p>
+        <p>Before pointing any coding app at real work, spend 60 seconds in Settings: turn off optional telemetry if you prefer, confirm the app only reads the folder you chose, and make sure you can undo changes with Git or a backup copy.</p>
+
+        <h3>Key Words (Plain English)</h3>
+        <div class="terms-grid">
+          <div class="term-chip"><strong>Telemetry</strong>Automatic usage statistics an app sends back to its makers (like crash counts or feature clicks).</div>
+          <div class="term-chip"><strong>Localhost (127.0.0.1)</strong>A private network address that only your own computer can reach—never exposed to the internet.</div>
+        </div>
+
+        <h3>Hands-On Mini-Project</h3>
+        <ol>
+          <li>Open Settings in your chosen coding helper (the exact menu name varies by app).</li>
+          <li>Locate Privacy / Telemetry and confirm your preferred opt-in or opt-out state.</li>
+          <li>Verify that your practice project lives in its own clean subfolder (for example <code>C:\Projects\practice_01</code>) rather than your Desktop or root drive.</li>
+          <li>Expected result: your workspace is isolated, backed up, and privacy-checked.</li>
+        </ol>
+
+        <div class="callout callout-warn">
+          <strong>Common Beginner Mistakes to Avoid:</strong>
+          <ul>
+          <li>Assuming &#x27;open source&#x27; automatically means zero analytics—always verify Settings once after installing.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Zero-API Note:</strong> Zero cost. Good privacy hygiene works across every free and open-source coding tool.
+        </div>
+      </article>
+
+          <section id="module-quiz">
+        <div class="quiz-box">
+          <h3>Quick Self-Check Quiz</h3>
+          <ol>
+          <li>Why do beginners use an open-source harness like T3 Code?</li>
+          <li>What did the 2026 T3 Code telemetry audit teach beginners?</li>
+          <li>What address keeps a local tool private to your own computer?</li>
+          </ol>
+          <details>
+            <summary>Show Answers</summary>
+            <ol>
+          <li><strong>Q1:</strong> It puts multiple coding agents, diffs, and commits in one control panel using existing access without paid API keys.</li>
+          <li><strong>Q2:</strong> Always check Privacy/Telemetry settings after installing any tool—even open-source apps.</li>
+          <li><strong>Q3:</strong> 127.0.0.1 (localhost).</li>
+            </ol>
+          </details>
+        </div>
+          </section>
+
+          <section class="lesson-card" id="module-sources">
+            <h3>Sources Behind Module 4</h3>
+            <p>Synthesized exclusively from TKB Dev's curated 2026 research playlists (uploaded in 2026, 5,000+ views).</p>
+        <details>
+          <summary>Module Source Videos (17 curated 2026 references)</summary>
+          <ol class="source-list">
+          <li><a href="https://www.youtube.com/watch?v=hfba9dAT6xE" target="_blank" rel="noopener noreferrer">The Best LOCAL Agentic Coding Workflow (Complete Guide)</a> — Tech With Tim (2,130,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=ktkDGQyRx3Y" target="_blank" rel="noopener noreferrer">Tauri vs Electrobun vs Deno Desktop: One Clear Winner</a> — Better Stack (297,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=atyZsZ4W9ag" target="_blank" rel="noopener noreferrer">T3 Code Review, but I Respect Your Time (November 2026)</a> — Your Average Tech Bro (211,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=zsIZss7SI-Q" target="_blank" rel="noopener noreferrer">Orca, T3 Code, Herdr. Где лучше работать с AI-агентами?</a> — Кирилл Сачков (24,600)</li>
+          <li><a href="https://www.youtube.com/watch?v=6x7hh6Qzm9U" target="_blank" rel="noopener noreferrer">T3 Code: Better Than Codex?</a> — Better Stack (297,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=rwg_FHx0fJg" target="_blank" rel="noopener noreferrer">I&#x27;m Finally Saying Goodbye to VS Code (Hello, T3 Code)</a> — ArjanCodes (347,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=zTQ3ChkfFI8" target="_blank" rel="noopener noreferrer">T3 Code Updated Review After 30 Days Of Using It</a> — Your Average Tech Bro (211,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=NBUW3YoO3Dw" target="_blank" rel="noopener noreferrer">So I tried Theo&#x27;s T3 Code...</a> — nunomaduro (32,400)</li>
+          <li><a href="https://www.youtube.com/watch?v=SAFrydhpgJo" target="_blank" rel="noopener noreferrer">T3 Code Has Completely Won Me Over</a> — Jan Marshal (58,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=ZNQ5Jdn-CwE" target="_blank" rel="noopener noreferrer">T3 Code: ENDLICH eine Steuerzentrale für ALLE deine Coding Agents (Open Source!)</a> — Alex Sprogis (22,100)</li>
+          <li><a href="https://www.youtube.com/watch?v=HtDKmjQ_uxE" target="_blank" rel="noopener noreferrer">T3 Code: All Your Coding Agents In One App</a> — NeuralNine (492,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=dxTdFiE-dQI" target="_blank" rel="noopener noreferrer">Probé T3 Code: ¿es mejor que Herder y Orca?</a> — Fazt Code (327,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=47Cr6kTURzE" target="_blank" rel="noopener noreferrer">I Tested The TOP AI Coding Agents So You Don&#x27;t Have To (T3, Orca, Herdr)</a> — Eric Michaud (26,700)</li>
+          <li><a href="https://www.youtube.com/watch?v=gIddBu2yQHs" target="_blank" rel="noopener noreferrer">Exploring T3 Code: Open Source Agent Control Surface + Mobile App</a> — Tonbi&#x27;s AI Garage (37,900)</li>
+          <li><a href="https://www.youtube.com/watch?v=XOKNB-hicWI" target="_blank" rel="noopener noreferrer">T3 Code is STEALING Your Data?</a> — AICodeKing (135,000)</li>
+          <li><a href="https://www.youtube.com/watch?v=o4h4czyHG4A" target="_blank" rel="noopener noreferrer">Yapay Zekaları Tek Tek Kullanmayı Bırakın (Bunu Deneyin)</a> — HQ NET (26,900)</li>
+          <li><a href="https://www.youtube.com/watch?v=_CpkC81Zqow" target="_blank" rel="noopener noreferrer">T3 Code: Another Agentic GUI that is GOOD BUT NOT USABLE..</a> — AICodeKing (135,000)</li>
+          </ol>
+        </details>
+          </section>
+
+          <nav class="pager" aria-label="Module pagination">
+            <a class="btn btn-ghost" href="module-3.html">&larr; Module 3</a>
+            <a class="btn btn-ghost" href="glossary.html">Glossary</a>
+            <a class="btn btn-primary" href="module-5.html">Next: Module 5 &rarr;</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>TKB Dev</strong> — Free Beginner AI &amp; Coding Course (Zero Paid APIs · Zero Trackers)</span>
+      <span><a href="index.html">Course Home</a> · <a href="glossary.html">Glossary</a> · <a href="cheatsheet.html">Cheat Sheet</a> · <a href="https://tkbdev.com/">tkbdev.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
