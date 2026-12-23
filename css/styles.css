@@ -501,6 +501,7 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1.25rem;
+  align-items: start;
 }
 
 .app-card {
@@ -594,7 +595,7 @@ a:hover {
   margin: 0 0 1rem;
   font-size: 0.93rem;
   color: var(--text-muted);
-  flex-grow: 1;
+  flex-grow: 0;
 }
 
 .app-specs {
